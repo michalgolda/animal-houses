@@ -6,8 +6,9 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Tested with Vitest](https://img.shields.io/badge/tested_with-Vitest-6E9F18?logo=vitest&logoColor=white)](https://vitest.dev/)
+[![Deployed on Vercel](https://img.shields.io/badge/deployed_on-Vercel-000000?logo=vercel&logoColor=white)](https://animal-houses.vercel.app)
 
-[Architecture](#architecture) · [Engineering decisions](#engineering-decisions) · [Getting started](#getting-started)
+**[Live demo](https://animal-houses.vercel.app)** · [Architecture](#architecture) · [Engineering decisions](#engineering-decisions) · [Getting started](#getting-started)
 
 <!-- Add a screenshot or GIF here, e.g. docs/assets/demo.gif, with a one-line caption. -->
 
@@ -17,7 +18,7 @@
 
 Small shops often keep their catalog in spreadsheets, where every product type needs different columns (size, material, intended animal…). Animal Houses is a Nuxt admin panel that treats those columns as **user-defined attributes**: an admin creates an attribute once ("Material: pine wood / plastic / metal"), and every product form, table column, filter and search index picks it up automatically.
 
-The app ships with a seeded catalog of 20 products and 9 attributes so it is usable immediately after `pnpm dev`. The interface is in Polish.
+The app ships with a seeded catalog of 20 products and 9 attributes so it is usable immediately — try it at **[animal-houses.vercel.app](https://animal-houses.vercel.app)** without cloning anything. The interface is in Polish.
 
 ---
 
@@ -45,6 +46,7 @@ The app ships with a seeded catalog of 20 products and 9 attributes so it is usa
 | Search | Fuse.js 7 |
 | IDs | short-uuid |
 | Tests | Vitest 5, `@nuxt/test-utils`, Vue Test Utils, Testing Library, happy-dom |
+| Hosting | Vercel (Git integration, Nitro `vercel` preset) |
 | Tooling | pnpm, ESLint (`@nuxt/eslint`), Prettier, Husky, commitlint (Conventional Commits) |
 
 ---
@@ -144,6 +146,16 @@ pnpm build      # server build
 pnpm generate   # static site
 pnpm preview    # preview the build locally
 ```
+
+### Deployment
+
+The app is deployed on **Vercel** at https://animal-houses.vercel.app.
+
+- Vercel's GitHub integration builds and deploys every push to `develop` to the Production environment; the deployment status is reported back to GitHub.
+- Nuxt's build engine (Nitro) detects Vercel and uses its `vercel` preset automatically, so the repository needs no `vercel.json` or extra configuration.
+- No environment variables are required. Because data lives in the browser's memory, each visitor gets their own copy of the seed catalog and changes are not shared between visitors.
+
+To deploy your own copy, import the repository in Vercel; the Nuxt framework preset and `pnpm` are detected from the project.
 
 ---
 
