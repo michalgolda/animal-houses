@@ -119,7 +119,7 @@ describe("Field component", () => {
             <p class="text-red-500 text-sm">{
               "value": "test error message"
               }</p>
-          </div><input id="test id" class="!border !border-red-500 !border-solid !focus:border-red-500 focus:border focus:border-secondary focus:border-solid rounded bg-gray-50 p-2 text-tertiary text-sm outline-none text-color-slate-700 border border-transparent">
+          </div><input id="test id" class="!border !border-red-500 !border-solid !focus:border-red-500 focus:border focus:border-secondary focus:border-solid rounded bg-gray-50 p-2 text-tertiary text-sm outline-none text-color-slate-700 border border-transparent" type="text">
         </div>
       </div>"
     `);

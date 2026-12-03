@@ -21,15 +21,15 @@ describe("AttributeFormEdit component", () => {
       "<div id="test-wrapper">
         <form novalidate="" class="flex flex-col gap-4">
           <div class="flex flex-col gap-y-1" type="text">
-            <div class="flex flex-col"><label for="nDPA1A9Vgag_0" class="font-semibold text-sm text-secondary">Nazwa</label>
+            <div class="flex flex-col"><label for="v-0-0-0" class="font-semibold text-sm text-secondary">Nazwa</label>
               <!--v-if-->
-            </div><input id="nDPA1A9Vgag_0" class="focus:border focus:border-secondary focus:border-solid rounded bg-gray-50 p-2 text-tertiary text-sm outline-none text-color-slate-700 border border-transparent" type="text">
+            </div><input id="v-0-0-0" class="focus:border focus:border-secondary focus:border-solid rounded bg-gray-50 p-2 text-tertiary text-sm outline-none text-color-slate-700 border border-transparent" type="text" value="test name">
           </div>
           <div class="flex flex-col gap-y-1" disabled="">
-            <div class="flex flex-col"><label for="nDPA1A9Vgag_1" class="font-semibold text-sm text-secondary">Typ</label>
+            <div class="flex flex-col"><label for="v-0-0-1" class="font-semibold text-sm text-secondary">Typ</label>
               <!--v-if-->
-            </div><select id="nDPA1A9Vgag_1" class="focus:border focus:border-secondary focus:border-solid rounded text-tertiary bg-gray-50 p-2 text-sm outline-none text-color-slate-700 border border-transparent" disabled="">
-              <option value="select">Select</option>
+            </div><select id="v-0-0-1" class="focus:border focus:border-secondary focus:border-solid rounded text-tertiary bg-gray-50 p-2 text-sm outline-none text-color-slate-700 border border-transparent" disabled="" value="select">
+              <option selected="" value="select">Select</option>
             </select>
           </div>
           <div class="flex flex-col gap-1"><span class="font-semibold text-sm text-secondary">Wartości</span>

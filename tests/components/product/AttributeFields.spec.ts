@@ -71,9 +71,9 @@ describe("AttributeFields component", () => {
       "<div id="test-wrapper">
         <div class="flex flex-col gap-4 max-h-32 overflow-y-auto">
           <div class="flex flex-col gap-y-1">
-            <div class="flex flex-col"><label for="nDPA1A9Vgag_1" class="font-semibold text-sm text-secondary">Izolacja</label>
+            <div class="flex flex-col"><label for="v-0-0-0" class="font-semibold text-sm text-secondary">Izolacja</label>
               <!--v-if-->
-            </div><select id="nDPA1A9Vgag_1" class="focus:border focus:border-secondary focus:border-solid rounded text-tertiary bg-gray-50 p-2 text-sm outline-none text-color-slate-700 border border-transparent">
+            </div><select id="v-0-0-0" class="focus:border focus:border-secondary focus:border-solid rounded text-tertiary bg-gray-50 p-2 text-sm outline-none text-color-slate-700 border border-transparent">
               <option value="Termiczna">Termiczna</option>
               <option value="Akustyczna">Akustyczna</option>
             </select>

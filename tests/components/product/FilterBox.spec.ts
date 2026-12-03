@@ -70,10 +70,10 @@ describe("AttributeFields component", () => {
           <form novalidate="" class="mt-4 flex flex-col gap-y-4">
             <div class="mt-4 flex flex-col gap-y-4 max-h-96 overflow-y-auto">
               <div class="flex flex-col gap-y-1">
-                <div class="flex flex-col"><label for="nDPA1A9Vgag_2" class="font-semibold text-sm text-secondary">Izolacja</label>
+                <div class="flex flex-col"><label for="v-0-0-0" class="font-semibold text-sm text-secondary">Izolacja</label>
                   <!--v-if-->
-                </div><select id="nDPA1A9Vgag_2" class="focus:border focus:border-secondary focus:border-solid rounded text-tertiary bg-gray-50 p-2 text-sm outline-none text-color-slate-700 border border-transparent">
-                  <option value="">Dowolna wartość</option>
+                </div><select id="v-0-0-0" class="focus:border focus:border-secondary focus:border-solid rounded text-tertiary bg-gray-50 p-2 text-sm outline-none text-color-slate-700 border border-transparent">
+                  <option selected="" value="">Dowolna wartość</option>
                   <option value="Termiczna">Termiczna</option>
                   <option value="Akustyczna">Akustyczna</option>
                 </select>

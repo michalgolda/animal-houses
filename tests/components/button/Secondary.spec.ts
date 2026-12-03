@@ -30,7 +30,7 @@ describe("ButtonSecondary component", () => {
     const component = await renderSuspended(ButtonSecondary, commonOptions);
 
     expect(component.html()).toMatchInlineSnapshot(
-      `"<div id="test-wrapper"><button class="text-white bg-secondary hover:bg-secondary/90 font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm text-white bg-secondary hover:bg-secondary/90" type="button">Secondary button component</button></div>"`
+      `"<div id="test-wrapper"><button type="button" class="text-white bg-secondary hover:bg-secondary/90 font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm text-white bg-secondary hover:bg-secondary/90">Secondary button component</button></div>"`
     );
   });
 });
