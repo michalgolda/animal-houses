@@ -1,0 +1,7 @@
+allowBuilds:
+  esbuild: false
+minimumReleaseAgeExclude:
+  - prettier@3.10.2
+peerDependencyRules:
+  allowedVersions:
+    "vite-plugin-vue-devtools>@vitejs/devtools": "0.8.3"
