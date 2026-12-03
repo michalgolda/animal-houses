@@ -24,7 +24,7 @@ export const useModal = (
     state.value.context = { ...context };
   };
 
-  watch(route, () => hide());
+  watch(route.path, () => hide());
 
   return {
     state,
