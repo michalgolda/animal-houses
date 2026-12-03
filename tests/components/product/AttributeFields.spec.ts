@@ -44,8 +44,8 @@ describe("AttributeFields component", () => {
     expect(isolationAttributeSelect.tagName).toBe("SELECT");
 
     expect(emits).toHaveProperty("updateAttributes", [
-      [[["s1AsBd2", ""]]],
-      [[["s1AsBd2", ""]]],
+      [[["s1AsBd2", "Termiczna"]]],
+      [[["s1AsBd2", "Termiczna"]]],
     ]);
 
     expect(isolationAttributeValueOptions.length).toBe(2);
