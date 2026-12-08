@@ -10,20 +10,20 @@ describe("Nav component", () => {
       "<div id="test-wrapper">
         <nav class="flex px-8 py-4 bg-white items-center w-full flex-col gap-y-4 md:flex-row"><img src="/logo.svg" alt="logo">
           <form class="flex flex-row md:ml-8 md:mr-auto w-full max-w-md">
-            <div class="flex flex-col rounded-e-none w-full" type="text" placeholder="Wyszukaj coś.." value="">
+            <div class="flex flex-col rounded-e-none w-full" type="text" placeholder="Search something..." value="">
               <div class="flex flex-col">
                 <!--v-if-->
                 <!--v-if-->
-              </div><input id="v-0-0-0" class="focus:border focus:border-secondary focus:border-solid rounded bg-gray-50 p-2 text-tertiary text-sm outline-none text-color-slate-700 border border-transparent rounded-e-none w-full" type="text" placeholder="Wyszukaj coś.." value="">
+              </div><input id="v-0-0-0" class="focus:border focus:border-secondary focus:border-solid rounded bg-gray-50 p-2 text-tertiary text-sm outline-none text-color-slate-700 border border-transparent rounded-e-none w-full" type="text" placeholder="Search something..." value="">
             </div>
             <div class="flex flex-col rounded-s-none border-l border-l-gray-100">
               <div class="flex flex-col">
                 <!--v-if-->
                 <!--v-if-->
               </div><select id="v-0-0-1" class="focus:border focus:border-secondary focus:border-solid rounded text-tertiary bg-gray-50 p-2 text-sm outline-none text-color-slate-700 border border-transparent rounded-s-none border-l border-l-gray-100">
-                <option selected="" value="all">Wszystko</option>
-                <option value="products">Produkty</option>
-                <option value="attributes">Atrybuty</option>
+                <option selected="" value="all">All</option>
+                <option value="products">Products</option>
+                <option value="attributes">Attributes</option>
               </select>
             </div>
           </form>
