@@ -11,6 +11,6 @@
 
 <script setup lang="ts">
 useHead({
-  title: "Animal-Houses - Attributes",
+  title: `Animal-Houses - ${$t("page.attributes.name")}`,
 });
 </script>

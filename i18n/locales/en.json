@@ -1,4 +1,15 @@
 {
+  "page": {
+    "products": {
+      "name": "Products"
+    },
+    "search": {
+      "name": "Search"
+    },
+    "attributes": {
+      "name": "Attributes"
+    }
+  },
   "SearchForm": {
     "placeholder": "Search something...",
     "ranges": {
