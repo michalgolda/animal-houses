@@ -88,5 +88,8 @@
     "ButtonSecondary": {
       "text": "Reset"
     }
+  },
+  "ProductFormAdd": {
+    "submit_button_label": "Add"
   }
 }

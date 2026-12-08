@@ -1,5 +1,8 @@
 <template>
-  <ProductForm submit-button-label="Dodaj" @submit="onSubmit" />
+  <ProductForm
+    :submit-button-label="$t('ProductFormAdd.submit_button_label')"
+    @submit="onSubmit"
+  />
 </template>
 
 <script setup lang="ts">
