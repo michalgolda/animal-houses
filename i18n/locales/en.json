@@ -130,5 +130,14 @@
   },
   "ProductModalTableColumnVisibility": {
     "title": "Column visibility"
+  },
+  "SearchResults": {
+    "products": {
+      "title": "Products"
+    },
+    "attributes": {
+      "title": "Attributes"
+    },
+    "empty_text": "No search results"
   }
 }
