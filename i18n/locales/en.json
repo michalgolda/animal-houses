@@ -147,5 +147,15 @@
     "ButtonSecondary": {
       "text": "Reset"
     }
+  },
+  "AttributeValidationSchema": {
+    "name": {
+      "min": "This field must have at least {min} characters",
+      "max": "This field can have at most {max} characters"
+    },
+    "required": "This field is required",
+    "values": {
+      "min": "You must add at least one value"
+    }
   }
 }

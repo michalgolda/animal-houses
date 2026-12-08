@@ -147,5 +147,15 @@
     "ButtonSecondary": {
       "text": "Resetuj"
     }
+  },
+  "AttributeValidationSchema": {
+    "name": {
+      "min": "To pole może mieć minimalnie {min} znaki",
+      "max": "To pole może mieć maksymalnie {max} znaków"
+    },
+    "required": "To pole jest wymagane",
+    "values": {
+      "min": "Musisz dodać minimum jedną wartość"
+    }
   }
 }
