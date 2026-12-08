@@ -5,5 +5,6 @@
     <img src="/logo.svg" alt="logo" />
     <SearchForm />
     <CurrencySelect class="ml-4" />
+    <LanguageSelect class="ml-4" />
   </nav>
 </template>

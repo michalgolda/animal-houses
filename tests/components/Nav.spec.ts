@@ -37,6 +37,15 @@ describe("Nav component", () => {
               <option value="USD">USD</option>
             </select>
           </div>
+          <div class="flex flex-col ml-4">
+            <div class="flex flex-col">
+              <!--v-if-->
+              <!--v-if-->
+            </div><select id="v-0-0-3" class="focus:border focus:border-secondary focus:border-solid rounded text-tertiary bg-gray-50 p-2 text-sm outline-none text-color-slate-700 border border-transparent ml-4">
+              <option selected="" value="en">EN</option>
+              <option value="pl">PL</option>
+            </select>
+          </div>
         </nav>
       </div>"
     `);
