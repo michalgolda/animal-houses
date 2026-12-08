@@ -67,5 +67,8 @@
   },
   "AttributeFormAdd": {
     "submit_button_label": "Dodaj"
+  },
+  "AttributeFormEdit": {
+    "submit_button_label": "Edytuj"
   }
 }
