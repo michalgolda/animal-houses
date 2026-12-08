@@ -7,7 +7,7 @@ export type ModalContext = Record<string, unknown>;
 
 export const useModal = (
   modalName: string,
-  defaultContext: ModalContext = {}
+  defaultContext: ModalContext = {},
 ) => {
   const route = useRoute();
   const state = useState<ModalState>(`${modalName}Modal`, () => ({

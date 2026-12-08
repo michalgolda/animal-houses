@@ -32,7 +32,7 @@ describe("BoxTitle component", () => {
       "<div id="test-wrapper">
         <h3 class="text-xl text-secondary font-semibold">test title</h3>
       </div>"
-    `
+    `,
     );
   });
 });

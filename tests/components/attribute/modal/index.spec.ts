@@ -5,7 +5,7 @@ import AttributeModalTableColumnVisibility from "@@/components/attribute/modal/T
 describe("AttributeModalTableColumnVisibility component", () => {
   it("renders unchanged", async () => {
     const container = await renderSuspended(
-      AttributeModalTableColumnVisibility
+      AttributeModalTableColumnVisibility,
     );
 
     expect(container.html()).toMatchInlineSnapshot(`

@@ -37,7 +37,7 @@ export const useSort = (name: string) => {
     (entity) => {
       const [year, month, day] = entity.createdAt.split("-");
       return new Date(Number(year), Number(month) - 1, Number(day));
-    }
+    },
   );
 
   const toggle = (attributeKey: string) => {

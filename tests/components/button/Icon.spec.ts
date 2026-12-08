@@ -37,7 +37,7 @@ describe("ButtonIcon component", () => {
     const component = await renderSuspended(ButtonIcon, commonOptions);
 
     expect(component.html()).toMatchInlineSnapshot(
-      `"<div id="test-wrapper"><button class="!py-1 !px-1 font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm !py-1 !px-1" type="button"><img class="w-6 h-6" style="min-width: 16px;" src="/test.png" width="24" height="24"></button></div>"`
+      `"<div id="test-wrapper"><button class="!py-1 !px-1 font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm !py-1 !px-1" type="button"><img class="w-6 h-6" style="min-width: 16px;" src="/test.png" width="24" height="24"></button></div>"`,
     );
   });
 });

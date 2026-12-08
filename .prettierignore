@@ -21,3 +21,6 @@ logs
 .env
 .env.*
 !.env.example
+
+# Lockfile (managed by pnpm)
+pnpm-lock.yaml

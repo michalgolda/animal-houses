@@ -55,13 +55,13 @@ export const useSearch = () => {
 
   const setProductResults = () => {
     productResults.value = mapResults(
-      productFuseFactory().search(state.value.phrase)
+      productFuseFactory().search(state.value.phrase),
     );
   };
 
   const setAttributeResults = () => {
     attributeResults.value = mapResults(
-      attributeFuseFactory().search(state.value.phrase)
+      attributeFuseFactory().search(state.value.phrase),
     );
   };
 
@@ -90,7 +90,7 @@ export const useSearch = () => {
         }
       }
       if (state.value.phrase.length === 0) reset();
-    }
+    },
   );
 
   return {

@@ -8,14 +8,14 @@ export const useTableColumnVisibility = (
   availableColumns: string[],
   defaultVisibleColumns: string[],
   maxVisibleColumns = 5,
-  minVisibleColumns = 2
+  minVisibleColumns = 2,
 ) => {
   const state = useState<TableColumnVisibilityState>(
     () => ({
       columns: availableColumns,
       visibleColumns: [...defaultVisibleColumns],
     }),
-    `${tableName}ColumnVisibility`
+    `${tableName}ColumnVisibility`,
   );
 
   const isVisible = (columnName: string) =>
@@ -27,7 +27,7 @@ export const useTableColumnVisibility = (
       state.value.visibleColumns.length > minVisibleColumns
     ) {
       state.value.visibleColumns = state.value.visibleColumns.filter(
-        (value) => value !== columnName
+        (value) => value !== columnName,
       );
     } else if (
       !isVisible(columnName) &&

@@ -58,7 +58,9 @@ const emit = defineEmits<{
 
 const values = ref<string[]>([...props.defaultValues]);
 
-!isEmpty(props.defaultValues) && emit("updateValues", props.defaultValues);
+if (!isEmpty(props.defaultValues)) {
+  emit("updateValues", props.defaultValues);
+}
 
 const addValue = () => values.value.push(`Value ${values.value.length + 1}`);
 

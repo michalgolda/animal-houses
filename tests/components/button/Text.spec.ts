@@ -29,7 +29,7 @@ describe("ButtonText component", () => {
     const component = await renderSuspended(ButtonText, commonOptions);
 
     expect(component.html()).toMatchInlineSnapshot(
-      `"<div id="test-wrapper"><button class="hover:bg-gray-50 text-tertiary font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm hover:bg-gray-50 text-tertiary" type="button">Text button component</button></div>"`
+      `"<div id="test-wrapper"><button class="hover:bg-gray-50 text-tertiary font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm hover:bg-gray-50 text-tertiary" type="button">Text button component</button></div>"`,
     );
   });
 });

@@ -29,6 +29,6 @@ const { data } = useDataHandler<ProductAttribute>(
   null,
   sort.state,
   sort.compareFunc,
-  sort.compareDateStringFunc
+  sort.compareDateStringFunc,
 );
 </script>

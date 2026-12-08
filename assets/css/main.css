@@ -2,11 +2,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #F8961E;
-  --color-secondary: #457B9D;
-  --color-tertiary: #1D3557;
+  --color-primary: #f8961e;
+  --color-secondary: #457b9d;
+  --color-tertiary: #1d3557;
 }
-
 
 @layer base {
   * {

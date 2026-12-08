@@ -30,7 +30,7 @@ describe("ButtonPrimary component", () => {
     const component = await renderSuspended(ButtonPrimary, commonOptions);
 
     expect(component.html()).toMatchInlineSnapshot(
-      `"<div id="test-wrapper"><button type="button" class="bg-primary hover:bg-primary/90 text-white font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm bg-primary hover:bg-primary/90 text-white">Primary button component</button></div>"`
+      `"<div id="test-wrapper"><button type="button" class="bg-primary hover:bg-primary/90 text-white font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm bg-primary hover:bg-primary/90 text-white">Primary button component</button></div>"`,
     );
   });
 });

@@ -64,7 +64,7 @@ const { value, errorMessage, handleBlur, handleChange } = useField(
   undefined,
   {
     initialValue: props.defaultValue,
-  }
+  },
 );
 
 const errorClasses = computed(() => {

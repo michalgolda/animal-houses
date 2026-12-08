@@ -27,7 +27,7 @@ describe("Button component", () => {
     const component = await renderSuspended(Button, commonOptions);
 
     expect(component.html()).toMatchInlineSnapshot(
-      `"<div id="test-wrapper"><button type="button" class="font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm">Base button component</button></div>"`
+      `"<div id="test-wrapper"><button type="button" class="font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm">Base button component</button></div>"`,
     );
   });
 });

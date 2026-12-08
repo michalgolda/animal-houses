@@ -52,8 +52,8 @@ const attributeStorage = useAttributeStorage();
 
 const isHidden = ref(false);
 
-const handleChange = (e: any, attributeId: string) => {
-  filter.setFilter(attributeId, e.target.value);
+const handleChange = (e: Event, attributeId: string) => {
+  filter.setFilter(attributeId, (e.target as HTMLSelectElement).value);
 };
 
 const handleToggle = () => (isHidden.value = !isHidden.value);

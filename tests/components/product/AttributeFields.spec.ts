@@ -27,7 +27,7 @@ describe("AttributeFields component", () => {
   it("renders without errors", async () => {
     const { emitted } = await renderSuspended(
       ProductAttributeFields,
-      commonOptions
+      commonOptions,
     );
 
     const isolationAttributeLabel = screen.getByLabelText("Izolacja");
@@ -51,12 +51,12 @@ describe("AttributeFields component", () => {
     expect(isolationAttributeValueOptions.length).toBe(2);
     expect(isolationAttributeValueOptions[0]).toHaveProperty(
       "value",
-      "Termiczna"
+      "Termiczna",
     );
     expect(isolationAttributeValueOptions[0].textContent).toBe("Termiczna");
     expect(isolationAttributeValueOptions[1]).toHaveProperty(
       "value",
-      "Akustyczna"
+      "Akustyczna",
     );
     expect(isolationAttributeValueOptions[1].textContent).toBe("Akustyczna");
   });
@@ -64,7 +64,7 @@ describe("AttributeFields component", () => {
   it("renders unchanged", async () => {
     const container = await renderSuspended(
       ProductAttributeFields,
-      commonOptions
+      commonOptions,
     );
 
     expect(container.html()).toMatchInlineSnapshot(`

@@ -33,7 +33,7 @@ describe("PrimaryOutlined component", () => {
     const component = await renderSuspended(PrimaryOutlined, commonOptions);
 
     expect(component.html()).toMatchInlineSnapshot(
-      `"<div id="test-wrapper"><button type="button" class="text-orange-500 border border-solid border-orange-500 hover:bg-orange-500 hover:text-white font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm text-orange-500 border border-solid border-orange-500 hover:bg-orange-500 hover:text-white">Primary outlined button component</button></div>"`
+      `"<div id="test-wrapper"><button type="button" class="text-orange-500 border border-solid border-orange-500 hover:bg-orange-500 hover:text-white font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm text-orange-500 border border-solid border-orange-500 hover:bg-orange-500 hover:text-white">Primary outlined button component</button></div>"`,
     );
   });
 });

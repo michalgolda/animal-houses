@@ -11,7 +11,11 @@ export const useFilter = () => {
 
   const setFilter = (attributeId: string, attributeValue: string) => {
     if (attributeValue === "") {
-      delete state.value.filters[attributeId];
+      state.value.filters = Object.fromEntries(
+        Object.entries(state.value.filters).filter(
+          ([id]) => id !== attributeId,
+        ),
+      );
     } else {
       state.value.filters[attributeId] = attributeValue;
     }
@@ -26,7 +30,7 @@ export const useFilter = () => {
 
   const filterFunc = (product: Product) => {
     for (const [attributeId, attributeValue] of Object.entries(
-      state.value.filters
+      state.value.filters,
     )) {
       if (attributeValue !== product.attributes[attributeId]) {
         return false;

@@ -28,7 +28,7 @@ The app ships with a seeded catalog of 20 products and 9 attributes so it is usa
 
 - **Product management:** add, edit and delete products (name, description, price, quantity) in modal forms with inline validation.
 - **Custom attributes:** define `select`-type attributes with their allowed values; product forms and validation rules are generated from them at runtime.
-- **Fuzzy search:** typo-tolerant search over products and attributes (names, descriptions, IDs and attribute values), scoped to *all*, *products* or *attributes*.
+- **Fuzzy search:** typo-tolerant search over products and attributes (names, descriptions, IDs and attribute values), scoped to _all_, _products_ or _attributes_.
 - **Attribute filters:** narrow the product list by any combination of attribute values; filters stack with search results.
 - **Sortable tables:** click a column header to toggle ascending/descending sort, with date-aware sorting for the creation date.
 - **Configurable columns:** show or hide table columns, including attribute columns, within sensible limits (2–6 visible).
@@ -39,17 +39,17 @@ The app ships with a seeded catalog of 20 products and 9 attributes so it is usa
 
 ## Tech Stack
 
-| Layer | Technology |
-|---|---|
-| Framework | Nuxt 4 (Vue 3, `<script setup>`), TypeScript 5.9 |
-| Styling | Tailwind CSS 4 (via `@tailwindcss/vite`) |
-| State | Nuxt `useState` composables — no external store |
-| Forms & validation | vee-validate 4, yup |
-| Search | Fuse.js 7 |
-| IDs | short-uuid |
-| Tests | Vitest 5, `@nuxt/test-utils`, Vue Test Utils, Testing Library, happy-dom |
-| Hosting | Vercel (deployed from GitHub Actions, Nitro `vercel` preset) |
-| Tooling | pnpm, ESLint (`@nuxt/eslint`), Prettier, Husky, commitlint (Conventional Commits) |
+| Layer              | Technology                                                                        |
+| ------------------ | --------------------------------------------------------------------------------- |
+| Framework          | Nuxt 4 (Vue 3, `<script setup>`), TypeScript 5.9                                  |
+| Styling            | Tailwind CSS 4 (via `@tailwindcss/vite`)                                          |
+| State              | Nuxt `useState` composables — no external store                                   |
+| Forms & validation | vee-validate 4, yup                                                               |
+| Search             | Fuse.js 7                                                                         |
+| IDs                | short-uuid                                                                        |
+| Tests              | Vitest 5, `@nuxt/test-utils`, Vue Test Utils, Testing Library, happy-dom          |
+| Hosting            | Vercel (deployed from GitHub Actions, Nitro `vercel` preset)                      |
+| Tooling            | pnpm, ESLint (`@nuxt/eslint`), Prettier, Husky, commitlint (Conventional Commits) |
 
 ---
 
@@ -74,13 +74,13 @@ flowchart LR
     UI --> Cur["useCurrency"] --> API(["exchangerate-api.com"])
 ```
 
-| Path | Responsibility |
-|---|---|
-| `pages/` | Route entry points; `/` redirects to `/products` |
-| `components/` | UI grouped by domain: `product/`, `attribute/`, `search/`, `table/`, `button/` |
-| `composables/` | State and logic: storage, search, filter, sort, modals, columns, currency |
-| `assets/*.json` | Seed data loaded into the store on first use |
-| `tests/components/` | Component tests mirroring the `components/` tree |
+| Path                | Responsibility                                                                 |
+| ------------------- | ------------------------------------------------------------------------------ |
+| `pages/`            | Route entry points; `/` redirects to `/products`                               |
+| `components/`       | UI grouped by domain: `product/`, `attribute/`, `search/`, `table/`, `button/` |
+| `composables/`      | State and logic: storage, search, filter, sort, modals, columns, currency      |
+| `assets/*.json`     | Seed data loaded into the store on first use                                   |
+| `tests/components/` | Component tests mirroring the `components/` tree                               |
 
 ---
 
@@ -104,7 +104,7 @@ flowchart LR
 
 - **Problem:** users need to find products by partial or misspelled names and attribute values.
 - **Considered:** plain `includes()` matching vs. a fuzzy-matching library.
-- **Chose:** Fuse.js indexes rebuilt from the current store on each query. The selected scope decides the destination: *all* opens a combined `/search` page, *products* or *attributes* filter the matching table in place. The cost: indexing is O(n) per query, fine for a catalog this size but not for tens of thousands of items.
+- **Chose:** Fuse.js indexes rebuilt from the current store on each query. The selected scope decides the destination: _all_ opens a combined `/search` page, _products_ or _attributes_ filter the matching table in place. The cost: indexing is O(n) per query, fine for a catalog this size but not for tens of thousands of items.
 - **Result:** typo-tolerant search across names, descriptions, IDs and attribute values.
 
 ---
@@ -166,8 +166,8 @@ To deploy your own copy, import the repository in Vercel; the Nuxt framework pre
 ## Usage
 
 1. **Products** (`/products`): browse the seeded catalog, filter by attributes on the left, click a column header to sort, use the toolbar to add a product or choose visible columns.
-2. **Attributes** (`/attributes`): add an attribute such as *Color* with values *Red, Green, Blue*. It immediately appears as a required field in the product form, a filter and an optional table column.
-3. **Search**: type in the top bar and pick a scope. With *All* you get a combined results page for products and attributes.
+2. **Attributes** (`/attributes`): add an attribute such as _Color_ with values _Red, Green, Blue_. It immediately appears as a required field in the product form, a filter and an optional table column.
+3. **Search**: type in the top bar and pick a scope. With _All_ you get a combined results page for products and attributes.
 4. **Currency**: switch PLN / EUR / USD in the top bar; prices are converted with the current rate.
 
 ---

@@ -16,7 +16,7 @@ describe("AttributeTableBodyRow component", () => {
   it("renders unchanged", async () => {
     const container = await renderSuspended(
       AttributeTableBodyRow,
-      commonOptions
+      commonOptions,
     );
 
     expect(container.html()).toMatchInlineSnapshot(`

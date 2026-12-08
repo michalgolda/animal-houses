@@ -1,8 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { renderSuspended } from "@nuxt/test-utils/runtime";
-import { screen } from "@testing-library/vue";
+import { screen, fireEvent } from "@testing-library/vue";
 import TableHeadCell from "@@/components/table/HeadCell.vue";
-import { fireEvent } from "@testing-library/vue";
 
 describe("TableHeadCell component", () => {
   const commonOptions = {
@@ -19,7 +18,7 @@ describe("TableHeadCell component", () => {
   it("renders without errors", async () => {
     const { container, emitted } = await renderSuspended(
       TableHeadCell,
-      commonOptions
+      commonOptions,
     );
 
     const wrapper = (container.firstChild?.firstChild as HTMLElement)

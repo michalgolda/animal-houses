@@ -35,7 +35,7 @@
           <TableCell
             v-if="
               columnVisibility.isVisible(
-                attributeStorage.getEntity(attribute.id).name
+                attributeStorage.getEntity(attribute.id).name,
               )
             "
             >{{ product.attributes[attribute.id] }}</TableCell
@@ -63,6 +63,6 @@ const { data } = useDataHandler<Product>(
   filter.filterFunc,
   sort.state,
   sort.compareFunc,
-  sort.compareDateStringFunc
+  sort.compareDateStringFunc,
 );
 </script>

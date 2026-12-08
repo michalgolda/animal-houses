@@ -1,8 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { renderSuspended } from "@nuxt/test-utils/runtime";
-import { screen } from "@testing-library/vue";
+import { screen, fireEvent } from "@testing-library/vue";
 import ColumnVisibilitySelect from "@@/components/table/ColumnVisibilitySelect.vue";
-import { fireEvent } from "@testing-library/vue";
 
 describe("ColumnVisibilitySelect component", () => {
   const commonOptions = {
@@ -15,7 +14,7 @@ describe("ColumnVisibilitySelect component", () => {
   it("renders without errors", async () => {
     const { container, emitted } = await renderSuspended(
       ColumnVisibilitySelect,
-      commonOptions
+      commonOptions,
     );
 
     const wrapper = (container.firstChild as HTMLElement).children[0];
@@ -47,7 +46,7 @@ describe("ColumnVisibilitySelect component", () => {
   it("renders unchanged", async () => {
     const container = await renderSuspended(
       ColumnVisibilitySelect,
-      commonOptions
+      commonOptions,
     );
 
     expect(container.html()).toMatchInlineSnapshot(`

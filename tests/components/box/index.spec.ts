@@ -35,7 +35,7 @@ describe("Box component", () => {
       "<div id="test-wrapper">
         <div class="bg-white rounded p-4 uppercase" role="presentation">test text</div>
       </div>"
-    `
+    `,
     );
   });
 });

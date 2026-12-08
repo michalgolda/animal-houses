@@ -31,12 +31,14 @@ const ranges = computed(() => [
   ["attributes", $t("SearchForm.ranges.attributes")],
 ]);
 
-const handleChangePhrase = (e: any) => {
-  search.state.value.phrase = e.target.value;
-  search.state.value.isActive = e.target.value !== "";
+const handleChangePhrase = (e: Event) => {
+  const phrase = (e.target as HTMLInputElement).value;
+  search.state.value.phrase = phrase;
+  search.state.value.isActive = phrase !== "";
 };
 
-const handleChangeRange = (e: any) => {
-  search.state.value.range = e.target.value;
+const handleChangeRange = (e: Event) => {
+  search.state.value.range = (e.target as HTMLSelectElement)
+    .value as SearchRange;
 };
 </script>

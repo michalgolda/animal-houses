@@ -37,7 +37,7 @@
       type="button"
       @click="
         initialValues
-          ? (resetForm({ values: { ...initialValues } }), handleReset())
+          ? (resetForm({ values: { ...resetValues } }), handleReset())
           : resetForm()
       "
     >
@@ -47,7 +47,7 @@
 </template>
 
 <script setup lang="ts">
-import { Form } from "vee-validate";
+import { Form, type GenericObject } from "vee-validate";
 
 const validationSchema = useAttributeValidationSchema();
 
@@ -60,21 +60,23 @@ export interface Props {
   };
 }
 const props = withDefaults(defineProps<Props>(), {
-  initialValues: {
+  initialValues: () => ({
     type: "select",
     values: [],
-  },
+  }),
 });
 
-const initialValuesCopy = ref({ ...props.initialValues });
+// Values used when resetting the form: the initial values plus one
+// `value-<index>` field per attribute value rendered by AttributeValuesInput.
+const resetValues = computed<GenericObject>(() => {
+  const values: GenericObject = { ...props.initialValues };
+  (props.initialValues.values ?? []).forEach((value, index) => {
+    values[`value-${index}`] = value;
+  });
+  return values;
+});
 
-for (let i = 0; i < initialValuesCopy.value.values.length; i++) {
-  const key = `value-${i}`;
-  const value = initialValuesCopy.value.values[i];
-  props.initialValues[key] = value;
-}
-
-const emit = defineEmits<{ submit: [any] }>();
+const emit = defineEmits<{ submit: [GenericObject] }>();
 
 const reset = ref(false);
 

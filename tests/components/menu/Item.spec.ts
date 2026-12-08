@@ -35,7 +35,7 @@ describe("MenuItem component", () => {
     const container = await renderSuspended(MenuItem, commonOptions);
 
     expect(container.html()).toMatchInlineSnapshot(
-      `"<div id="test-wrapper"><a href="/test" class="flex items-center gap-x-2 px-8 py-4 text-left bg-secondary hover:bg-secondary/90 cursor-pointer w-full"><img src="/test.png" alt="test" width="42" height="42"><span class="text-lg text-white">test</span></a></div>"`
+      `"<div id="test-wrapper"><a href="/test" class="flex items-center gap-x-2 px-8 py-4 text-left bg-secondary hover:bg-secondary/90 cursor-pointer w-full"><img src="/test.png" alt="test" width="42" height="42"><span class="text-lg text-white">test</span></a></div>"`,
     );
   });
 });

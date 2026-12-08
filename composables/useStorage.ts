@@ -2,7 +2,7 @@ export type K = { id: string };
 
 export const useStorage = <T extends K>(
   storageName: string,
-  defaultEntities: T[] = []
+  defaultEntities: T[] = [],
 ) => {
   const entities = useState<T[]>(`${storageName}Storage`, () => [
     ...defaultEntities,

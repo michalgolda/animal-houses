@@ -1,8 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { renderSuspended } from "@nuxt/test-utils/runtime";
-import { screen } from "@testing-library/vue";
+import { screen, fireEvent } from "@testing-library/vue";
 import TableHeadRow from "@@/components/table/HeadRow.vue";
-import { fireEvent } from "@testing-library/vue";
 
 describe("TableHeadRow component", () => {
   const commonOptions = {

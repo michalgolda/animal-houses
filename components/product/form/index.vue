@@ -61,7 +61,7 @@
 </template>
 
 <script setup lang="ts">
-import { Form } from "vee-validate";
+import { Form, type GenericObject } from "vee-validate";
 
 const validationSchema = useProductValidationSchema();
 
@@ -77,10 +77,10 @@ export interface Props {
 }
 
 withDefaults(defineProps<Props>(), {
-  initialValues: {
+  initialValues: () => ({
     description: "",
-  },
+  }),
 });
 
-const emit = defineEmits<{ submit: [any] }>();
+const emit = defineEmits<{ submit: [GenericObject] }>();
 </script>

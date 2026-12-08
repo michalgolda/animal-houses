@@ -9,7 +9,7 @@ export const useProductTableColumnVisibility = () => {
     "product",
     ["id", "name", "price", "quantity", "createdAt"],
     ["id", "name", "price", "quantity", "createdAt"],
-    6
+    6,
   );
 
   const columns = computed(() => {

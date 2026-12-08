@@ -44,11 +44,12 @@ const emit = defineEmits<{
 
 const attributes = ref<ProductAttributes>({ ...props.defaultAttributes });
 
-!isEmpty(props.defaultAttributes) &&
+if (!isEmpty(props.defaultAttributes)) {
   emit("updateAttributes", Object.entries(attributes.value));
+}
 
-const changeAttribute = (e: any, attributeId: string) => {
-  attributes.value[attributeId] = e.target.value;
+const changeAttribute = (e: Event, attributeId: string) => {
+  attributes.value[attributeId] = (e.target as HTMLSelectElement).value;
   console.log(attributes.value);
   emit("updateAttributes", Object.entries(attributes.value));
 };

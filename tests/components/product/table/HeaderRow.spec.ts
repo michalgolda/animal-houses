@@ -1,6 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
 import { renderSuspended, mockNuxtImport } from "@nuxt/test-utils/runtime";
-import { screen } from "@testing-library/vue";
 import ProductTableHeaderRow from "@@/components/product/table/HeaderRow.vue";
 
 // const sortState = {

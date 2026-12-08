@@ -5,7 +5,7 @@ export const useDataHandler = <T>(
   filterFunc,
   sortState,
   sortCompareFunc,
-  sortCompareDateStringFunc
+  sortCompareDateStringFunc,
 ) => {
   const data = ref<T[]>([...dataSource.value]);
 
@@ -19,7 +19,7 @@ export const useDataHandler = <T>(
           : sortCompareFunc;
       data.value.sort(compareFunc);
     },
-    { deep: true }
+    { deep: true },
   );
 
   watch(
@@ -37,7 +37,7 @@ export const useDataHandler = <T>(
         }
       }
     },
-    { deep: true }
+    { deep: true },
   );
 
   return {

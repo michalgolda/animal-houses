@@ -16,7 +16,7 @@ export const useCurrency = (defaultCurrencyCode: CurrencyCode = "PLN") => {
       const res = await fetch(`https://api.exchangerate-api.com/v4/latest/PLN`);
       const data = await res.json();
       return data.rates[currencyCode];
-    } catch (error) {
+    } catch {
       return 1;
     }
   };
@@ -28,7 +28,7 @@ export const useCurrency = (defaultCurrencyCode: CurrencyCode = "PLN") => {
     () => state.value.code,
     async () => {
       state.value.exchangeRate = await getExchangeRate(state.value.code);
-    }
+    },
   );
 
   return {

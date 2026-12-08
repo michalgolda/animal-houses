@@ -1,7 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import { renderSuspended, mockNuxtImport } from "@nuxt/test-utils/runtime";
-import { screen } from "@testing-library/vue";
-import { fireEvent } from "@testing-library/vue";
+import { screen, fireEvent } from "@testing-library/vue";
 import FilterBox from "@@/components/product/FilterBox.vue";
 
 const resetFilterMock = vi.fn();
