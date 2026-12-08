@@ -45,5 +45,8 @@
   },
   "AttributeModalAdd": {
     "title": "Dodaj atrybut"
+  },
+  "AttributeModalEdit": {
+    "title": "Edytuj atrybut"
   }
 }

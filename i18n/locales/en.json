@@ -45,5 +45,11 @@
   },
   "AttributeModalAdd": {
     "title": "Add attribute"
+  },
+  "AttributeModalEdit": {
+    "title": "Edit attribute"
+  },
+  "AttributeModalTableColumnVisibility": {
+    "title": "Column visibility"
   }
 }

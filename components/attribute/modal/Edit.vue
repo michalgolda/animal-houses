@@ -1,6 +1,6 @@
 <template>
   <Modal
-    title="Edytuj atrybut"
+    :title="$t('AttributeModalEdit.title')"
     :show="!modal.state.value.hidden"
     @close="modal.hide()"
   >
