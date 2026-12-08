@@ -122,5 +122,8 @@
   },
   "ProductModalEdit": {
     "title": "Edytuj produkt"
+  },
+  "ProductModalTableColumnVisibility": {
+    "title": "Widoczność kolumn"
   }
 }
