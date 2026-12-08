@@ -76,5 +76,17 @@
     "ButtonPrimary": {
       "text": "Dodaj produkt"
     }
+  },
+  "ProductFilterBox": {
+    "title": "Filtry",
+    "ButtonText": {
+      "text": {
+        "hide": "Ukryj",
+        "show": "Pokaż"
+      }
+    },
+    "ButtonSecondary": {
+      "text": "Resetuj"
+    }
   }
 }

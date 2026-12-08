@@ -1,9 +1,11 @@
 <template>
   <Box class="lg:w-96 w-full h-min lg:sticky lg:top-4" v-bind="$attrs">
     <div class="flex items-start justify-between">
-      <BoxTitle>filtry</BoxTitle>
+      <BoxTitle>{{ $t("ProductFilterBox.title") }}</BoxTitle>
       <ButtonText class="lg:hidden" @click="handleToggle">{{
-        isHidden ? "Pokaż" : "Ukryj"
+        isHidden
+          ? $t("ProductFilterBox.ButtonText.text.show")
+          : $t("ProductFilterBox.ButtonText.text.hide")
       }}</ButtonText>
     </div>
     <Form
@@ -31,9 +33,9 @@
         <ButtonSecondary
           type="button"
           class="lg:w-full w-full"
-          @click="resetForm(), filter.resetFilter()"
+          @click="(resetForm(), filter.resetFilter())"
         >
-          Resetuj</ButtonSecondary
+          {{ $t("ProductFilterBox.ButtonSecondary.text") }}</ButtonSecondary
         >
       </div>
     </Form>
