@@ -94,5 +94,27 @@
   },
   "ProductFormEdit": {
     "submit_button_label": "Edit"
+  },
+  "ProductForm": {
+    "Field": {
+      "name": {
+        "label": "Name"
+      },
+      "description": {
+        "label": "Description"
+      },
+      "price": {
+        "label": "Price"
+      },
+      "quantity": {
+        "label": "Quantity"
+      }
+    },
+    "attributes": {
+      "title": "Attributes"
+    },
+    "ButtonSecondary": {
+      "text": "Reset"
+    }
   }
 }

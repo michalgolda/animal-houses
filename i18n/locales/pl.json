@@ -94,5 +94,27 @@
   },
   "ProductFormEdit": {
     "submit_button_label": "Edytuj"
+  },
+  "ProductForm": {
+    "Field": {
+      "name": {
+        "label": "Nazwa"
+      },
+      "description": {
+        "label": "Opis"
+      },
+      "price": {
+        "label": "Cena"
+      },
+      "quantity": {
+        "label": "Ilość"
+      }
+    },
+    "attributes": {
+      "title": "Atrybuty"
+    },
+    "ButtonSecondary": {
+      "text": "Resetuj"
+    }
   }
 }

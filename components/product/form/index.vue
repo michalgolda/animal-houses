@@ -7,19 +7,21 @@
   >
     <Field
       type="text"
-      label="Nazwa"
+      :label="$t('ProductForm.Field.name.label')"
       name="name"
       v-bind="initialValues?.name && { defaultValue: initialValues.name }"
     />
     <Field
       is="textarea"
       style="max-height: 256px; min-height: 64px"
-      label="Opis"
+      :label="$t('ProductForm.Field.description.label')"
       name="description"
       :default-value="initialValues.description"
     />
 
-    <p class="text-md font-bold text-tertiary">Atrybuty</p>
+    <p class="text-md font-bold text-tertiary">
+      {{ $t("ProductForm.attributes.title") }}
+    </p>
     <ProductAttributeFields
       :default-attributes="
         initialValues?.attributes ? initialValues.attributes : {}
@@ -33,14 +35,14 @@
       <Field
         type="number"
         class="w-full"
-        label="Cena"
+        :label="$t('ProductForm.Field.price.label')"
         name="price"
         v-bind="initialValues?.price && { defaultValue: initialValues.price }"
       />
       <Field
         type="number"
         class="w-full"
-        label="Ilość"
+        :label="$t('ProductForm.Field.quantity.label')"
         name="quantity"
         v-bind="
           initialValues?.quantity && { defaultValue: initialValues.quantity }
@@ -52,7 +54,8 @@
       @click="
         initialValues ? resetForm({ values: initialValues }) : resetForm()
       "
-      >Resetuj
+    >
+      {{ $t("ProductForm.ButtonSecondary.text") }}
     </ButtonSecondary>
   </Form>
 </template>
