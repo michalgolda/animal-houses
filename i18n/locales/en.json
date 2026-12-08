@@ -87,6 +87,11 @@
     },
     "ButtonSecondary": {
       "text": "Reset"
+    },
+    "Field": {
+      "option": {
+        "any": "Any value"
+      }
     }
   },
   "ProductFormAdd": {

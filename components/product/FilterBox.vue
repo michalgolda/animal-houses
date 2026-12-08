@@ -22,7 +22,9 @@
           :label="attribute.name"
           @change="(e: any) => handleChange(e, attribute.id)"
         >
-          <option value="" selected>Dowolna wartość</option>
+          <option value="" selected>
+            {{ $t("ProductFilterBox.Field.option.any") }}
+          </option>
           <option v-for="value in attribute.values" :key="value" :value="value">
             {{ value }}
           </option>

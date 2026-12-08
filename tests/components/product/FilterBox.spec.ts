@@ -73,7 +73,7 @@ describe("AttributeFields component", () => {
                 <div class="flex flex-col"><label for="v-0-0-0" class="font-semibold text-sm text-secondary">Izolacja</label>
                   <!--v-if-->
                 </div><select id="v-0-0-0" class="focus:border focus:border-secondary focus:border-solid rounded text-tertiary bg-gray-50 p-2 text-sm outline-none text-color-slate-700 border border-transparent">
-                  <option selected="" value="">Dowolna wartość</option>
+                  <option selected="" value="">Any value</option>
                   <option value="Termiczna">Termiczna</option>
                   <option value="Akustyczna">Akustyczna</option>
                 </select>
