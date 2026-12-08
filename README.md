@@ -18,7 +18,7 @@
 
 Small shops often keep their catalog in spreadsheets, where every product type needs different columns (size, material, intended animal…). Animal Houses is a Nuxt admin panel that treats those columns as **user-defined attributes**: an admin creates an attribute once ("Material: pine wood / plastic / metal"), and every product form, table column, filter and search index picks it up automatically.
 
-The app ships with a seeded catalog of 20 products and 9 attributes so it is usable immediately — try it at **[animal-houses.vercel.app](https://animal-houses.vercel.app)** without cloning anything. The interface is in Polish.
+The app ships with a seeded catalog of 20 products and 9 attributes so it is usable immediately — try it at **[animal-houses.vercel.app](https://animal-houses.vercel.app)** without cloning anything. The interface is available in Polish (default) and English.
 
 ---
 
@@ -187,7 +187,6 @@ Git hooks enforce quality locally: Husky runs the test suite on `pre-push` and c
 
 - **No persistence:** data lives in memory; a page reload restores the seed data.
 - **Currency fallback is silent:** if the exchange-rate API is unreachable, prices are shown with a rate of 1 and no warning.
-- **Polish-only UI**, with labels hard-coded in components.
 
 **Roadmap**
 
@@ -195,8 +194,8 @@ Git hooks enforce quality locally: Husky runs the test suite on `pre-push` and c
 - **Authentication:** sign-in with Supabase Auth — email/password and magic link, plus external identity providers (Google, GitHub) via OAuth — with role-based access so only admins can edit the catalog.
 - **Server-side search:** replace client-side Fuse.js with Postgres full-text search, then a hybrid mode that blends keyword ranking with semantic similarity (kNN search over product embeddings, e.g. pgvector).
 - **Checkout:** a customer-facing storefront with cart and a Stripe Checkout flow, using webhooks to confirm payments and decrement stock.
-- **Translations:** extract hard-coded Polish labels into locale files with `@nuxtjs/i18n`, add English, and a language switcher in the top bar.
 - **Quality:** a GitHub Actions workflow running lint and tests with a status badge, and unit tests for the composables (`useDataHandler`, `useSearch`, `useFilter`, `useSort`).
+- ~~**Translations:** extract hard-coded Polish labels into locale files with `@nuxtjs/i18n`, add English, and a language switcher in the top bar.~~ Done: Polish and English locales with locale-prefixed routes (`/pl/...`, `/en/...`) and a language switcher in the top bar.
 
 ---
 
