@@ -1,6 +1,6 @@
 <template>
   <Modal
-    title="Widoczność kolumn"
+    :title="$t('AttributeModalTableColumnVisibility.title')"
     :show="!modal.state.value.hidden"
     @close="modal.hide()"
   >

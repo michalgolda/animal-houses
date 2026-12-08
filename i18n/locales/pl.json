@@ -48,5 +48,8 @@
   },
   "AttributeModalEdit": {
     "title": "Edytuj atrybut"
+  },
+  "AttributeModalTableColumnVisibility": {
+    "title": "Widoczność kolumn"
   }
 }
