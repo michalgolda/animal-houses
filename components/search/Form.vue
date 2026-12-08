@@ -12,14 +12,10 @@
       is="select"
       name="search-range"
       class="rounded-s-none border-l border-l-gray-100"
+      :value="search.state.value.range"
       @change="handleChangeRange"
     >
-      <option
-        v-for="[range, rangeName] in ranges"
-        :key="range"
-        :value="range"
-        :selected="range === search.state.value.range"
-      >
+      <option v-for="[range, rangeName] in ranges" :key="range" :value="range">
         {{ rangeName }}
       </option>
     </Field>

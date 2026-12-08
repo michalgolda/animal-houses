@@ -2,6 +2,7 @@
   <Field
     is="select"
     name="language"
+    :value="locale"
     v-bind="$attrs"
     @change="handleChangeLanguage"
   >
@@ -9,7 +10,6 @@
       v-for="language in locales"
       :key="language.code"
       :value="language.code"
-      :selected="language.code === locale"
     >
       {{ language.code.toUpperCase() }}
     </option>

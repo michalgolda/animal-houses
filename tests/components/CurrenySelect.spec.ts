@@ -28,6 +28,19 @@ describe("CurrencySelect component", () => {
     expect(spyOnCodeSetter).toHaveBeenCalled();
   });
 
+  it("shows current currency code as selected value", async () => {
+    const originalState = currency.state.value;
+    currency.state.value = { code: "EUR" };
+
+    await renderSuspended(CurrencySelect);
+
+    const select = screen.getByRole("combobox") as HTMLSelectElement;
+
+    expect(select.value).toBe("EUR");
+
+    currency.state.value = originalState;
+  });
+
   it("renders unchanged", async () => {
     const container = await renderSuspended(CurrencySelect);
 

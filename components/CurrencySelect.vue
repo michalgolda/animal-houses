@@ -2,6 +2,7 @@
   <Field
     is="select"
     name="currency"
+    :value="currency.state.value.code"
     v-bind="$attrs"
     @change="handleChangeCurrency"
   >
@@ -9,7 +10,6 @@
       v-for="currencyCode in ['PLN', 'EUR', 'USD']"
       :key="currencyCode"
       :value="currencyCode"
-      :selected="currencyCode === currency.state.value.code"
     >
       {{ currencyCode }}
     </option>

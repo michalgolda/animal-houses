@@ -28,6 +28,9 @@ describe("LanguageSelect component", () => {
       "PL",
     ]);
     expect(options[0].selected).toBe(true);
+    expect((screen.getByRole("combobox") as HTMLSelectElement).value).toBe(
+      "en",
+    );
   });
 
   it("changes locale on select change", async () => {
@@ -45,12 +48,12 @@ describe("LanguageSelect component", () => {
 
     expect(container.html()).toMatchInlineSnapshot(`
       "<div id="test-wrapper">
-        <div class="flex flex-col">
+        <div class="flex flex-col" value="en">
           <div class="flex flex-col">
             <!--v-if-->
             <!--v-if-->
-          </div><select id="v-0-0-0" class="focus:border focus:border-secondary focus:border-solid rounded text-tertiary bg-gray-50 p-2 text-sm outline-none text-color-slate-700 border border-transparent">
-            <option selected="" value="en">EN</option>
+          </div><select id="v-0-0-0" class="focus:border focus:border-secondary focus:border-solid rounded text-tertiary bg-gray-50 p-2 text-sm outline-none text-color-slate-700 border border-transparent" value="en">
+            <option value="en">EN</option>
             <option value="pl">PL</option>
           </select>
         </div>
