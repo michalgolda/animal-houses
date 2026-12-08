@@ -9,7 +9,7 @@
           <BoxTitle>{{ title }}</BoxTitle>
           <ButtonIcon
             class="hover:rotate-180 duration-200"
-            icon-src="close.svg"
+            icon-src="/close.svg"
             width="24"
             height="24"
             @click="emit('close')"
