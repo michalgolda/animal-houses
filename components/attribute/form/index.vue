@@ -7,19 +7,21 @@
   >
     <Field
       type="text"
-      label="Nazwa"
+      :label="$t('AttributeForm.Field.name.label')"
       name="name"
       v-bind="initialValues?.name && { defaultValue: initialValues.name }"
     />
 
     <Field
       is="select"
-      label="Typ"
+      :label="$t('AttributeForm.Field.type.label')"
       name="type"
       v-bind="initialValues?.type && { defaultValue: initialValues.type }"
       disabled
     >
-      <option value="select" selected>Select</option>
+      <option value="select" selected>
+        {{ $t("AttributeForm.Field.type.option.select") }}
+      </option>
     </Field>
     <AttributeValuesInput
       :default-values="initialValues.values"
@@ -39,7 +41,7 @@
           : resetForm()
       "
     >
-      Resetuj
+      {{ $t("AttributeForm.ButtonSecondary.text") }}
     </ButtonSecondary>
   </Form>
 </template>

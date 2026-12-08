@@ -1,11 +1,11 @@
 <template>
   <Box class="w-full h-min">
-    <BoxTitle>produkty</BoxTitle>
+    <BoxTitle>{{ $t("SearchResults.products.title") }}</BoxTitle>
     <p
       v-if="search.productResults.value.length === 0"
       class="text-l mt-4 normalcase text-gray-400"
     >
-      Brak wyników wyszukiwania
+      {{ $t("SearchResults.empty_text") }}
     </p>
     <div v-else class="mt-4 flex flex-col gap-y-4">
       <SearchResultItem
@@ -18,12 +18,12 @@
     </div>
   </Box>
   <Box class="w-full h-min">
-    <BoxTitle>atrybuty</BoxTitle>
+    <BoxTitle>{{ $t("SearchResults.attributes.title") }}</BoxTitle>
     <p
       v-if="search.attributeResults.value.length === 0"
       class="text-l mt-4 normalcase text-gray-400"
     >
-      Brak wyników wyszukiwania
+      {{ $t("SearchResults.empty_text") }}
     </p>
     <div v-else class="mt-4 flex flex-col gap-y-4">
       <SearchResultItem

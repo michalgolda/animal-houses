@@ -24,7 +24,7 @@ describe("ProductBox component", () => {
       "<div id="test-wrapper">
         <div class="bg-white rounded p-4 uppercase w-full !px-4 !pt-4 pb-0 h-min w-full !px-4 !pt-4 pb-0 h-min">
           <div class="flex flex-row justify-between items-start">
-            <h3 class="text-xl text-secondary font-semibold">produkty</h3><button icon-src="/plus-box.svg" class="bg-primary hover:bg-primary/90 text-white font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm bg-primary hover:bg-primary/90 text-white">Dodaj produkt</button>
+            <h3 class="text-xl text-secondary font-semibold">Products</h3><button icon-src="/plus-box.svg" class="bg-primary hover:bg-primary/90 text-white font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm bg-primary hover:bg-primary/90 text-white">Add product</button>
           </div>
           <div class="table w-full normal-case border-separate border-spacing-y-4 mt-2 mt-2">
             <div class="table-header-group">

@@ -1,7 +1,7 @@
 <template>
   <ProductForm
     :initial-values="initialValues"
-    submit-button-label="Edytuj"
+    :submit-button-label="$t('ProductFormEdit.submit_button_label')"
     @submit="onSubmit"
   />
 </template>

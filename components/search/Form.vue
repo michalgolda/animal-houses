@@ -3,7 +3,7 @@
     <Field
       name="search-phrase"
       type="text"
-      placeholder="Wyszukaj coś.."
+      :placeholder="$t('SearchForm.placeholder')"
       class="rounded-e-none w-full"
       :value="search.state.value.phrase"
       @input="handleChangePhrase"
@@ -30,9 +30,9 @@
 const search = useSearch();
 
 const ranges = ref([
-  ["all", "Wszystko"],
-  ["products", "Produkty"],
-  ["attributes", "Atrybuty"],
+  ["all", $t("SearchForm.ranges.all")],
+  ["products", $t("SearchForm.ranges.products")],
+  ["attributes", $t("SearchForm.ranges.attributes")],
 ]);
 
 const handleChangePhrase = (e: any) => {

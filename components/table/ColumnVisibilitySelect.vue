@@ -10,7 +10,9 @@
       <p class="normal-case">{{ translateColumnName(column) }}</p>
     </div>
   </div>
-  <ButtonSecondary @click="emit('reset')">Resetuj</ButtonSecondary>
+  <ButtonSecondary @click="emit('reset')">{{
+    $t("TableColumnVisibilitySelect.ButtonSecondary.text")
+  }}</ButtonSecondary>
 </template>
 
 <script setup lang="ts">

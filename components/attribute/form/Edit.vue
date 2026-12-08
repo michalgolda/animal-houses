@@ -1,7 +1,7 @@
 <template>
   <AttributeForm
     :initial-values="initialValues"
-    submit-button-label="Edytuj"
+    :submit-button-label="$t('AttributeFormEdit.submit_button_label')"
     @submit="onSubmit"
   />
 </template>

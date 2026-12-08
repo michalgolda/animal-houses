@@ -6,6 +6,6 @@
 
 <script setup lang="ts">
 useHead({
-  title: "Animal-Houses - Search",
+  title: `Animal-Houses - ${$t("page.search.name")}`,
 });
 </script>

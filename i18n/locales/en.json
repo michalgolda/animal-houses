@@ -1,0 +1,176 @@
+{
+  "page": {
+    "products": {
+      "name": "Products"
+    },
+    "search": {
+      "name": "Search"
+    },
+    "attributes": {
+      "name": "Attributes"
+    }
+  },
+  "SearchForm": {
+    "placeholder": "Search something...",
+    "ranges": {
+      "all": "All",
+      "products": "Products",
+      "attributes": "Attributes"
+    }
+  },
+  "Menu": {
+    "item": {
+      "products": {
+        "name": "Products"
+      },
+      "attributes": {
+        "name": "Attributes"
+      }
+    }
+  },
+  "Footer": {
+    "text": "Created by"
+  },
+  "AttributeBox": {
+    "title": "Attributes",
+    "ButtonPrimary": {
+      "text": "Add attribute"
+    }
+  },
+  "AttributeValuesInput": {
+    "label": "Values",
+    "Field": {
+      "placeholder": "Enter value"
+    }
+  },
+  "AttributeModalAdd": {
+    "title": "Add attribute"
+  },
+  "AttributeModalEdit": {
+    "title": "Edit attribute"
+  },
+  "AttributeModalTableColumnVisibility": {
+    "title": "Column visibility"
+  },
+  "AttributeForm": {
+    "Field": {
+      "name": {
+        "label": "Name"
+      },
+      "type": {
+        "label": "Type",
+        "option": {
+          "select": "Select"
+        }
+      }
+    },
+    "ButtonSecondary": {
+      "text": "Reset"
+    }
+  },
+  "AttributeFormAdd": {
+    "submit_button_label": "Add"
+  },
+  "AttributeFormEdit": {
+    "submit_button_label": "Edit"
+  },
+  "ProductBox": {
+    "title": "Products",
+    "ButtonPrimary": {
+      "text": "Add product"
+    }
+  },
+  "ProductFilterBox": {
+    "title": "Filters",
+    "ButtonText": {
+      "text": {
+        "hide": "Hide",
+        "show": "Show"
+      }
+    },
+    "ButtonSecondary": {
+      "text": "Reset"
+    },
+    "Field": {
+      "option": {
+        "any": "Any value"
+      }
+    }
+  },
+  "ProductFormAdd": {
+    "submit_button_label": "Add"
+  },
+  "ProductFormEdit": {
+    "submit_button_label": "Edit"
+  },
+  "ProductForm": {
+    "Field": {
+      "name": {
+        "label": "Name"
+      },
+      "description": {
+        "label": "Description"
+      },
+      "price": {
+        "label": "Price"
+      },
+      "quantity": {
+        "label": "Quantity"
+      }
+    },
+    "attributes": {
+      "title": "Attributes"
+    },
+    "ButtonSecondary": {
+      "text": "Reset"
+    }
+  },
+  "ProductModalAdd": {
+    "title": "Add product"
+  },
+  "ProductModalEdit": {
+    "title": "Edit product"
+  },
+  "ProductModalTableColumnVisibility": {
+    "title": "Column visibility"
+  },
+  "SearchResults": {
+    "products": {
+      "title": "Products"
+    },
+    "attributes": {
+      "title": "Attributes"
+    },
+    "empty_text": "No search results"
+  },
+  "TableColumnVisibilitySelect": {
+    "ButtonSecondary": {
+      "text": "Reset"
+    }
+  },
+  "AttributeValidationSchema": {
+    "name": {
+      "min": "This field must have at least {min} characters",
+      "max": "This field can have at most {max} characters"
+    },
+    "required": "This field is required",
+    "values": {
+      "min": "You must add at least one value"
+    }
+  },
+  "ProductValidationSchema": {
+    "name": {
+      "min": "This field cannot have fewer than {min} characters",
+      "max": "This field cannot have more than {max} characters"
+    },
+    "required": "This field is required",
+    "number": {
+      "type_error": "This field must be a number",
+      "min": "This field can have a minimum value of {min}",
+      "max": "This field can have a maximum value of {max}"
+    },
+    "attributes": {
+      "min": "This field must contain at least {min} values"
+    }
+  }
+}

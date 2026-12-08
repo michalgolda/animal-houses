@@ -1,5 +1,8 @@
 <template>
-  <AttributeForm submit-button-label="Dodaj" @submit="onSubmit" />
+  <AttributeForm
+    :submit-button-label="$t('AttributeFormAdd.submit_button_label')"
+    @submit="onSubmit"
+  />
 </template>
 
 <script setup lang="ts">

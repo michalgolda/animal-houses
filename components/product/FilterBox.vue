@@ -1,9 +1,11 @@
 <template>
   <Box class="lg:w-96 w-full h-min lg:sticky lg:top-4" v-bind="$attrs">
     <div class="flex items-start justify-between">
-      <BoxTitle>filtry</BoxTitle>
+      <BoxTitle>{{ $t("ProductFilterBox.title") }}</BoxTitle>
       <ButtonText class="lg:hidden" @click="handleToggle">{{
-        isHidden ? "Pokaż" : "Ukryj"
+        isHidden
+          ? $t("ProductFilterBox.ButtonText.text.show")
+          : $t("ProductFilterBox.ButtonText.text.hide")
       }}</ButtonText>
     </div>
     <Form
@@ -20,7 +22,9 @@
           :label="attribute.name"
           @change="(e: any) => handleChange(e, attribute.id)"
         >
-          <option value="" selected>Dowolna wartość</option>
+          <option value="" selected>
+            {{ $t("ProductFilterBox.Field.option.any") }}
+          </option>
           <option v-for="value in attribute.values" :key="value" :value="value">
             {{ value }}
           </option>
@@ -31,9 +35,9 @@
         <ButtonSecondary
           type="button"
           class="lg:w-full w-full"
-          @click="resetForm(), filter.resetFilter()"
+          @click="(resetForm(), filter.resetFilter())"
         >
-          Resetuj</ButtonSecondary
+          {{ $t("ProductFilterBox.ButtonSecondary.text") }}</ButtonSecondary
         >
       </div>
     </Form>

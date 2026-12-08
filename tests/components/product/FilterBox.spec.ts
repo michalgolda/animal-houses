@@ -31,7 +31,7 @@ describe("AttributeFields component", () => {
     await renderSuspended(FilterBox);
 
     const attributeSelect = screen.getByRole("combobox");
-    const resetButton = screen.getByText("Resetuj");
+    const resetButton = screen.getByText("Reset");
 
     expect(attributeSelect).toBeDefined();
     expect(attributeSelect.children.length).toBe(3);
@@ -48,13 +48,13 @@ describe("AttributeFields component", () => {
   it("toggle button working without any problems", async () => {
     const { rerender } = await renderSuspended(FilterBox);
 
-    const toggleButtonBeforeToggle = screen.getByText("Ukryj");
+    const toggleButtonBeforeToggle = screen.getByText("Hide");
     expect(toggleButtonBeforeToggle).toBeDefined();
 
     fireEvent.click(toggleButtonBeforeToggle);
     await rerender({});
 
-    const toggleButtonAfterToggle = screen.getByText("Pokaż");
+    const toggleButtonAfterToggle = screen.getByText("Show");
     expect(toggleButtonAfterToggle).toBeDefined();
   });
 
@@ -65,7 +65,7 @@ describe("AttributeFields component", () => {
       "<div id="test-wrapper">
         <div class="bg-white rounded p-4 uppercase lg:w-96 w-full h-min lg:sticky lg:top-4 lg:w-96 w-full h-min lg:sticky lg:top-4">
           <div class="flex items-start justify-between">
-            <h3 class="text-xl text-secondary font-semibold">filtry</h3><button class="hover:bg-gray-50 text-tertiary lg:hidden lg:hidden font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm hover:bg-gray-50 text-tertiary lg:hidden lg:hidden">Ukryj</button>
+            <h3 class="text-xl text-secondary font-semibold">Filters</h3><button class="hover:bg-gray-50 text-tertiary lg:hidden lg:hidden font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm hover:bg-gray-50 text-tertiary lg:hidden lg:hidden">Hide</button>
           </div>
           <form novalidate="" class="mt-4 flex flex-col gap-y-4">
             <div class="mt-4 flex flex-col gap-y-4 max-h-96 overflow-y-auto">
@@ -73,13 +73,13 @@ describe("AttributeFields component", () => {
                 <div class="flex flex-col"><label for="v-0-0-0" class="font-semibold text-sm text-secondary">Izolacja</label>
                   <!--v-if-->
                 </div><select id="v-0-0-0" class="focus:border focus:border-secondary focus:border-solid rounded text-tertiary bg-gray-50 p-2 text-sm outline-none text-color-slate-700 border border-transparent">
-                  <option selected="" value="">Dowolna wartość</option>
+                  <option selected="" value="">Any value</option>
                   <option value="Termiczna">Termiczna</option>
                   <option value="Akustyczna">Akustyczna</option>
                 </select>
               </div>
             </div>
-            <div class="flex flex-row gap-4 lg:flex-col"><button type="button" class="lg:w-full w-full text-white bg-secondary hover:bg-secondary/90 lg:w-full w-full font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm lg:w-full w-full text-white bg-secondary hover:bg-secondary/90 lg:w-full w-full"> Resetuj</button></div>
+            <div class="flex flex-row gap-4 lg:flex-col"><button type="button" class="lg:w-full w-full text-white bg-secondary hover:bg-secondary/90 lg:w-full w-full font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm lg:w-full w-full text-white bg-secondary hover:bg-secondary/90 lg:w-full w-full">Reset</button></div>
           </form>
         </div>
       </div>"
