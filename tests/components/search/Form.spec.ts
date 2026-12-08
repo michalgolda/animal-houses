@@ -1,8 +1,30 @@
 import { describe, it, expect } from "vitest";
+import { nextTick } from "vue";
 import { renderSuspended } from "@nuxt/test-utils/runtime";
 import SearchForm from "@@/components/search/Form.vue";
 
 describe("SearchForm component", () => {
+  it("translates range options after locale change", async () => {
+    const { $i18n } = useNuxtApp();
+    const container = await renderSuspended(SearchForm);
+
+    const optionTexts = () =>
+      Array.from(container.container.querySelectorAll("option")).map((option) =>
+        option.textContent?.trim(),
+      );
+
+    expect(optionTexts()).toEqual(["All", "Products", "Attributes"]);
+
+    try {
+      await $i18n.setLocale("pl");
+      await nextTick();
+
+      expect(optionTexts()).toEqual(["Wszystko", "Produkty", "Atrybuty"]);
+    } finally {
+      await $i18n.setLocale("en");
+    }
+  });
+
   it("renders unchanged", async () => {
     const container = await renderSuspended(SearchForm);
 

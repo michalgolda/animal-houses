@@ -25,7 +25,7 @@
 <script setup lang="ts">
 const search = useSearch();
 
-const ranges = ref([
+const ranges = computed(() => [
   ["all", $t("SearchForm.ranges.all")],
   ["products", $t("SearchForm.ranges.products")],
   ["attributes", $t("SearchForm.ranges.attributes")],
