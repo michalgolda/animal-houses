@@ -59,7 +59,7 @@ describe("ColumnVisibilitySelect component", () => {
           <div class="cursor-pointer p-4 border border-gray-100 rounded">
             <p class="normal-case">Nazwa</p>
           </div>
-        </div><button class="text-white bg-secondary hover:bg-secondary/90 font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm text-white bg-secondary hover:bg-secondary/90">Resetuj</button>
+        </div><button class="text-white bg-secondary hover:bg-secondary/90 font-semibold inline-flex items-center gap-x-2 leading-tight justify-center rounded px-8 py-2 text-sm text-white bg-secondary hover:bg-secondary/90">Reset</button>
       </div>"
     `);
   });

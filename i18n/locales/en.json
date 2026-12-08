@@ -139,5 +139,10 @@
       "title": "Attributes"
     },
     "empty_text": "No search results"
+  },
+  "TableColumnVisibilitySelect": {
+    "ButtonSecondary": {
+      "text": "Reset"
+    }
   }
 }
