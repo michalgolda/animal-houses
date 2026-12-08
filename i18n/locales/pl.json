@@ -1,0 +1,10 @@
+{
+  "SearchForm": {
+    "placeholder": "Wyszukaj coś...",
+    "ranges": {
+      "all": "Wszystko",
+      "products": "Produkty",
+      "attributes": "Atrybuty"
+    }
+  }
+}
