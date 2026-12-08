@@ -41,6 +41,10 @@ jobs:
         run: pnpm dlx vercel@latest pull --yes --environment=production --token="$VERCEL_TOKEN"
 
       - name: Build
+        # Nitro only auto-detects Vercel inside Vercel's own build servers,
+        # so set the preset explicitly for `vercel build` on the runner.
+        env:
+          NITRO_PRESET: vercel
         run: pnpm dlx vercel@latest build --prod --token="$VERCEL_TOKEN"
 
       - name: Deploy
