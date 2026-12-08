@@ -70,5 +70,11 @@
   },
   "AttributeFormEdit": {
     "submit_button_label": "Edit"
+  },
+  "ProductBox": {
+    "title": "Products",
+    "ButtonPrimary": {
+      "text": "Add product"
+    }
   }
 }
