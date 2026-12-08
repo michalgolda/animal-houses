@@ -91,5 +91,8 @@
   },
   "ProductFormAdd": {
     "submit_button_label": "Add"
+  },
+  "ProductFormEdit": {
+    "submit_button_label": "Edit"
   }
 }
