@@ -116,5 +116,8 @@
     "ButtonSecondary": {
       "text": "Resetuj"
     }
+  },
+  "ProductModalAdd": {
+    "title": "Dodaj produkt"
   }
 }
