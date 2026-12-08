@@ -1,5 +1,7 @@
 <template></template>
 
 <script setup lang="ts">
-await navigateTo("/products");
+const localePath = useLocalePath();
+
+await navigateTo(localePath("products"));
 </script>

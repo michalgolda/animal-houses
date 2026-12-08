@@ -40,6 +40,7 @@
 <script setup lang="ts">
 const search = useSearch();
 const router = useRouter();
+const localePath = useLocalePath();
 const attributeModalEdit = useAttributeModalEdit();
 const attributeStorage = useAttributeStorage();
 const productModalEdit = useProductModalEdit();
@@ -50,7 +51,7 @@ const editAttribute = (attributeId: string) => {
     attributeId,
     initialValues: attributeStorage.getEntity(attributeId),
   });
-  router.push({ path: "/attributes" });
+  router.push(localePath("attributes"));
   search.reset();
 };
 
@@ -59,7 +60,7 @@ const editProduct = (productId: string) => {
     productId,
     initialValues: productStorage.getEntity(productId),
   });
-  router.push({ path: "/products" });
+  router.push(localePath("products"));
   search.reset();
 };
 </script>

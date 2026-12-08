@@ -13,6 +13,7 @@ const attributeResults = ref([]);
 
 export const useSearch = () => {
   const router = useRouter();
+  const localePath = useLocalePath();
   const state = useState<SearchState>("search", () => ({
     phrase: "",
     isActive: false,
@@ -76,15 +77,15 @@ export const useSearch = () => {
           case "all":
             setProductResults();
             setAttributeResults();
-            router.push({ path: "/search" });
+            router.push(localePath("search"));
             break;
           case "products":
             setProductResults();
-            router.push({ path: "/products" });
+            router.push(localePath("products"));
             break;
           case "attributes":
             setAttributeResults();
-            router.push({ path: "/attributes" });
+            router.push(localePath("attributes"));
             break;
         }
       }
