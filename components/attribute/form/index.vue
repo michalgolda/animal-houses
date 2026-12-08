@@ -7,14 +7,14 @@
   >
     <Field
       type="text"
-      label="Nazwa"
+      :label="$t('AttributeForm.Field.name.label')"
       name="name"
       v-bind="initialValues?.name && { defaultValue: initialValues.name }"
     />
 
     <Field
       is="select"
-      label="Typ"
+      :label="$t('AttributeForm.Field.type.label')"
       name="type"
       v-bind="initialValues?.type && { defaultValue: initialValues.type }"
       disabled
@@ -39,7 +39,7 @@
           : resetForm()
       "
     >
-      Resetuj
+      {{ $t("AttributeForm.ButtonSecondary.text") }}
     </ButtonSecondary>
   </Form>
 </template>

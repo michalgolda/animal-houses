@@ -51,5 +51,18 @@
   },
   "AttributeModalTableColumnVisibility": {
     "title": "Column visibility"
+  },
+  "AttributeForm": {
+    "Field": {
+      "name": {
+        "label": "Name"
+      },
+      "type": {
+        "label": "Type"
+      }
+    },
+    "ButtonSecondary": {
+      "text": "Reset"
+    }
   }
 }
