@@ -30,5 +30,11 @@
   },
   "Footer": {
     "text": "Created by"
+  },
+  "AttributeBox": {
+    "title": "Attributes",
+    "ButtonPrimary": {
+      "text": "Add attribute"
+    }
   }
 }

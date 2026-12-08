@@ -30,5 +30,11 @@
   },
   "Footer": {
     "text": "Stworzone przez"
+  },
+  "AttributeBox": {
+    "title": "Atrybuty",
+    "ButtonPrimary": {
+      "text": "Dodaj atrybut"
+    }
   }
 }
