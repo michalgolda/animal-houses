@@ -1,6 +1,6 @@
 <template>
   <Modal
-    title="Edytuj produkt"
+    :title="$t('ProductModalEdit.title')"
     :show="!modal.state.value.hidden"
     @close="modal.hide()"
   >

@@ -119,5 +119,8 @@
   },
   "ProductModalAdd": {
     "title": "Dodaj produkt"
+  },
+  "ProductModalEdit": {
+    "title": "Edytuj produkt"
   }
 }
