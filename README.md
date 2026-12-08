@@ -6,6 +6,8 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Tested with Vitest](https://img.shields.io/badge/tested_with-Vitest-6E9F18?logo=vitest&logoColor=white)](https://vitest.dev/)
+[![CI](https://github.com/michalgolda/animal-houses/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/michalgolda/animal-houses/actions/workflows/ci.yml)
+[![CD](https://github.com/michalgolda/animal-houses/actions/workflows/cd.yml/badge.svg)](https://github.com/michalgolda/animal-houses/actions/workflows/cd.yml)
 [![Deployed on Vercel](https://img.shields.io/badge/deployed_on-Vercel-000000?logo=vercel&logoColor=white)](https://animal-houses.vercel.app)
 
 **[Live demo](https://animal-houses.vercel.app)** · [Architecture](#architecture) · [Engineering decisions](#engineering-decisions) · [Getting started](#getting-started)
@@ -46,7 +48,7 @@ The app ships with a seeded catalog of 20 products and 9 attributes so it is usa
 | Search | Fuse.js 7 |
 | IDs | short-uuid |
 | Tests | Vitest 5, `@nuxt/test-utils`, Vue Test Utils, Testing Library, happy-dom |
-| Hosting | Vercel (Git integration, Nitro `vercel` preset) |
+| Hosting | Vercel (deployed from GitHub Actions, Nitro `vercel` preset) |
 | Tooling | pnpm, ESLint (`@nuxt/eslint`), Prettier, Husky, commitlint (Conventional Commits) |
 
 ---
@@ -151,9 +153,11 @@ pnpm preview    # preview the build locally
 
 The app is deployed on **Vercel** at https://animal-houses.vercel.app.
 
-- Vercel's GitHub integration builds and deploys every push to `develop` to the Production environment; the deployment status is reported back to GitHub.
-- Nuxt's build engine (Nitro) detects Vercel and uses its `vercel` preset automatically, so the repository needs no `vercel.json` or extra configuration.
-- No environment variables are required. Because data lives in the browser's memory, each visitor gets their own copy of the seed catalog and changes are not shared between visitors.
+- Every push to `develop` runs the **CI** workflow ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) with two jobs, `lint` and `tests`. Only when both pass does the **CD** workflow ([`.github/workflows/cd.yml`](.github/workflows/cd.yml)) build that exact commit with the Vercel CLI and deploy it to Production.
+- Vercel's own Git deployments from `develop` are turned off in [`vercel.json`](vercel.json), so a commit that fails CI never reaches production. Other branches still get Vercel preview deployments.
+- Nuxt's build engine (Nitro) detects Vercel and uses its `vercel` preset automatically.
+- CD needs three repository secrets: `VERCEL_TOKEN` (created in Vercel → Account Settings → Tokens), and `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID` (from `.vercel/project.json` after running `vercel link` locally).
+- The app itself needs no environment variables. Because data lives in the browser's memory, each visitor gets their own copy of the seed catalog and changes are not shared between visitors.
 
 To deploy your own copy, import the repository in Vercel; the Nuxt framework preset and `pnpm` are detected from the project.
 
@@ -179,7 +183,7 @@ pnpm lint:fix     # auto-fix formatting and lint issues
 
 Tests run in the Nuxt Vitest environment and cover the UI components (buttons, fields, modals, forms, tables, search, filters) with snapshot and behavior tests.
 
-Git hooks enforce quality locally: Husky runs the test suite on `pre-push` and commitlint enforces Conventional Commits on `commit-msg`. There is no CI workflow yet.
+Git hooks enforce quality locally: Husky runs the test suite on `pre-push` and commitlint enforces Conventional Commits on `commit-msg`. In GitHub Actions, the CI workflow runs `lint` and `tests` on every push and pull request to `develop`, and gates production deployment.
 
 ---
 
@@ -194,7 +198,7 @@ Git hooks enforce quality locally: Husky runs the test suite on `pre-push` and c
 - **Authentication:** sign-in with Supabase Auth — email/password and magic link, plus external identity providers (Google, GitHub) via OAuth — with role-based access so only admins can edit the catalog.
 - **Server-side search:** replace client-side Fuse.js with Postgres full-text search, then a hybrid mode that blends keyword ranking with semantic similarity (kNN search over product embeddings, e.g. pgvector).
 - **Checkout:** a customer-facing storefront with cart and a Stripe Checkout flow, using webhooks to confirm payments and decrement stock.
-- **Quality:** a GitHub Actions workflow running lint and tests with a status badge, and unit tests for the composables (`useDataHandler`, `useSearch`, `useFilter`, `useSort`).
+- **Quality:** ~~a GitHub Actions workflow running lint and tests with a status badge~~ (done: CI/CD workflows), and unit tests for the composables (`useDataHandler`, `useSearch`, `useFilter`, `useSort`).
 - ~~**Translations:** extract hard-coded Polish labels into locale files with `@nuxtjs/i18n`, add English, and a language switcher in the top bar.~~ Done: Polish and English locales with locale-prefixed routes (`/pl/...`, `/en/...`) and a language switcher in the top bar.
 
 ---
