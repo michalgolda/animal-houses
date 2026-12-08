@@ -17,5 +17,15 @@
       "products": "Products",
       "attributes": "Attributes"
     }
+  },
+  "Menu": {
+    "item": {
+      "products": {
+        "name": "Products"
+      },
+      "attributes": {
+        "name": "Attributes"
+      }
+    }
   }
 }

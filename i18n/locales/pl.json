@@ -17,5 +17,15 @@
       "products": "Produkty",
       "attributes": "Atrybuty"
     }
+  },
+  "Menu": {
+    "item": {
+      "products": {
+        "name": "Produkty"
+      },
+      "attributes": {
+        "name": "Atrybuty"
+      }
+    }
   }
 }
