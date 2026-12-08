@@ -1,6 +1,6 @@
 <template>
   <Modal
-    title="Dodaj atrybut"
+    :title="$t('AttributeModalAdd.title')"
     :show="!modal.state.value.hidden"
     @close="modal.hide()"
   >

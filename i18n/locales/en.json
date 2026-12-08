@@ -42,5 +42,8 @@
     "Field": {
       "placeholder": "Enter value"
     }
+  },
+  "AttributeModalAdd": {
+    "title": "Add attribute"
   }
 }

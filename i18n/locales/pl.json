@@ -42,5 +42,8 @@
     "Field": {
       "placeholder": "Podaj wartość"
     }
+  },
+  "AttributeModalAdd": {
+    "title": "Dodaj atrybut"
   }
 }
