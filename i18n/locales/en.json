@@ -58,7 +58,10 @@
         "label": "Name"
       },
       "type": {
-        "label": "Type"
+        "label": "Type",
+        "option": {
+          "select": "Select"
+        }
       }
     },
     "ButtonSecondary": {

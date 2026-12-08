@@ -19,7 +19,9 @@
       v-bind="initialValues?.type && { defaultValue: initialValues.type }"
       disabled
     >
-      <option value="select" selected>Select</option>
+      <option value="select" selected>
+        {{ $t("AttributeForm.Field.type.option.select") }}
+      </option>
     </Field>
     <AttributeValuesInput
       :default-values="initialValues.values"
