@@ -157,5 +157,20 @@
     "values": {
       "min": "You must add at least one value"
     }
+  },
+  "ProductValidationSchema": {
+    "name": {
+      "min": "This field cannot have fewer than {min} characters",
+      "max": "This field cannot have more than {max} characters"
+    },
+    "required": "This field is required",
+    "number": {
+      "type_error": "This field must be a number",
+      "min": "This field can have a minimum value of {min}",
+      "max": "This field can have a maximum value of {max}"
+    },
+    "attributes": {
+      "min": "This field must contain at least {min} values"
+    }
   }
 }

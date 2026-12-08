@@ -157,5 +157,20 @@
     "values": {
       "min": "Musisz dodać minimum jedną wartość"
     }
+  },
+  "ProductValidationSchema": {
+    "name": {
+      "min": "To pole nie może mieć mniej niż {min} znaków",
+      "max": "To pole nie może mieć więcej niż {max} znaków"
+    },
+    "required": "To pole jest wymagane",
+    "number": {
+      "type_error": "To pole musi być liczbą",
+      "min": "To pole może mieć minimalną wartość {min}",
+      "max": "To pole może mieć maksymalną wartość {max}"
+    },
+    "attributes": {
+      "min": "To pole musi zawierać minimum {min} wartości"
+    }
   }
 }
