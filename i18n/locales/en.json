@@ -36,5 +36,11 @@
     "ButtonPrimary": {
       "text": "Add attribute"
     }
+  },
+  "AttributeValuesInput": {
+    "label": "Values",
+    "Field": {
+      "placeholder": "Enter value"
+    }
   }
 }

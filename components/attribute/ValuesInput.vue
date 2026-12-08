@@ -1,6 +1,8 @@
 <template>
   <div class="flex flex-col gap-1">
-    <span class="font-semibold text-sm text-secondary">Wartości</span>
+    <span class="font-semibold text-sm text-secondary">{{
+      $t("AttributeValuesInput.label")
+    }}</span>
     <p v-if="errorMessage" class="text-red-500 text-sm">{{ errorMessage }}</p>
     <div
       :class="{ 'border-red-500': errorMessage }"
@@ -14,7 +16,7 @@
         <Field
           class="w-full"
           type="text"
-          placeholder="Podaj wartość"
+          :placeholder="$t('AttributeValuesInput.Field.placeholder')"
           :name="`value-${valueIndex}`"
           :default-value="value"
           @focusout="(e) => checkValue(e, valueIndex)"
@@ -80,7 +82,7 @@ watch(
   (updatedValues: string[]) => {
     emit("updateValues", updatedValues);
   },
-  { deep: true }
+  { deep: true },
 );
 
 const { reset } = toRefs(props);

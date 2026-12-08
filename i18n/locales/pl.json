@@ -36,5 +36,11 @@
     "ButtonPrimary": {
       "text": "Dodaj atrybut"
     }
+  },
+  "AttributeValuesInput": {
+    "label": "Wartości",
+    "Field": {
+      "placeholder": "Podaj wartość"
+    }
   }
 }
