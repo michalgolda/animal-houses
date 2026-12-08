@@ -64,5 +64,8 @@
     "ButtonSecondary": {
       "text": "Resetuj"
     }
+  },
+  "AttributeFormAdd": {
+    "submit_button_label": "Dodaj"
   }
 }
