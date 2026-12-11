@@ -56,6 +56,7 @@ describe("Nav component", () => {
               <option value="pl">PL</option>
             </select>
           </div>
+          <div class="flex items-center gap-x-2 ml-4"><a href="/en/login" class="font-semibold rounded px-8 py-2 text-sm bg-primary hover:bg-primary/90 text-white whitespace-nowrap">Sign in</a></div>
         </nav>
       </div>"
     `);

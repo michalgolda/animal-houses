@@ -6,5 +6,6 @@
     <SearchForm />
     <CurrencySelect class="ml-4" />
     <LanguageSelect class="ml-4" />
+    <AuthUserMenu class="ml-4" />
   </nav>
 </template>

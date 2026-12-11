@@ -8,6 +8,44 @@
     },
     "attributes": {
       "name": "Atrybuty"
+    },
+    "login": {
+      "name": "Logowanie",
+      "tab": {
+        "password": "Hasło",
+        "magicLink": "Magiczny link"
+      },
+      "separator": "lub",
+      "noAccount": "Nie masz konta?",
+      "NuxtLink": {
+        "text": {
+          "forgotPassword": "Nie pamiętasz hasła?",
+          "register": "Załóż je"
+        }
+      }
+    },
+    "register": {
+      "name": "Załóż konto",
+      "hasAccount": "Masz już konto?",
+      "NuxtLink": {
+        "text": "Zaloguj się"
+      }
+    },
+    "forgotPassword": {
+      "name": "Reset hasła",
+      "NuxtLink": {
+        "text": "Wróć do logowania"
+      }
+    },
+    "updatePassword": {
+      "name": "Ustaw nowe hasło"
+    },
+    "confirm": {
+      "name": "Logowanie",
+      "waiting": "Kończenie logowania…",
+      "NuxtLink": {
+        "text": "Wróć do logowania"
+      }
     }
   },
   "SearchForm": {
@@ -171,6 +209,125 @@
     },
     "attributes": {
       "min": "To pole musi zawierać minimum {min} wartości"
+    }
+  },
+  "AuthFormPassword": {
+    "Field": {
+      "email": {
+        "label": "E-mail"
+      },
+      "password": {
+        "label": "Hasło"
+      }
+    },
+    "ButtonPrimary": {
+      "text": "Zaloguj się"
+    }
+  },
+  "AuthFormMagicLink": {
+    "Field": {
+      "email": {
+        "label": "E-mail"
+      }
+    },
+    "ButtonPrimary": {
+      "text": "Wyślij magiczny link"
+    },
+    "ButtonText": {
+      "text": "Użyj innego adresu e-mail"
+    },
+    "AuthMessage": {
+      "text": "Magiczny link został pomyślnie wysłany na podany adres e-mail."
+    }
+  },
+  "AuthFormRegister": {
+    "Field": {
+      "email": {
+        "label": "E-mail"
+      },
+      "password": {
+        "label": "Hasło"
+      },
+      "passwordConfirmation": {
+        "label": "Powtórz hasło"
+      }
+    },
+    "ButtonPrimary": {
+      "text": "Załóż konto"
+    },
+    "AuthMessage": {
+      "text": "Sprawdź skrzynkę, aby potwierdzić adres e-mail."
+    }
+  },
+  "AuthFormForgotPassword": {
+    "Field": {
+      "email": {
+        "label": "E-mail"
+      }
+    },
+    "ButtonPrimary": {
+      "text": "Wyślij link"
+    },
+    "AuthMessage": {
+      "text": "Jeśli konto z tym adresem istnieje, wysłaliśmy link do resetu hasła."
+    }
+  },
+  "AuthFormUpdatePassword": {
+    "Field": {
+      "password": {
+        "label": "Nowe hasło"
+      },
+      "passwordConfirmation": {
+        "label": "Powtórz hasło"
+      }
+    },
+    "ButtonPrimary": {
+      "text": "Zmień hasło"
+    },
+    "AuthMessage": {
+      "text": {
+        "success": "Hasło zostało zmienione.",
+        "noSession": "Ten link jest nieprawidłowy lub wygasł."
+      }
+    },
+    "NuxtLink": {
+      "text": {
+        "signIn": "Zaloguj się nowym hasłem",
+        "requestNewLink": "Poproś o nowy link"
+      }
+    }
+  },
+  "AuthOAuthButton": {
+    "Button": {
+      "text": "Kontynuuj przez {provider}"
+    }
+  },
+  "AuthUserMenu": {
+    "NuxtLink": {
+      "text": "Zaloguj się"
+    },
+    "ButtonText": {
+      "text": "Wyloguj"
+    }
+  },
+  "AuthValidationSchema": {
+    "required": "To pole jest wymagane",
+    "email": "Podaj prawidłowy adres e-mail",
+    "password": {
+      "min": "Hasło musi mieć co najmniej {min} znaków",
+      "match": "Hasła nie są takie same"
+    }
+  },
+  "Auth": {
+    "errors": {
+      "invalid_credentials": "Nieprawidłowy e-mail lub hasło",
+      "email_not_confirmed": "Potwierdź adres e-mail przed zalogowaniem",
+      "user_already_exists": "Konto z tym adresem e-mail już istnieje",
+      "otp_expired": "Link jest nieprawidłowy lub wygasł",
+      "over_email_send_rate_limit": "Wysłano zbyt wiele wiadomości. Spróbuj później",
+      "weak_password": "To hasło jest zbyt słabe",
+      "same_password": "Nowe hasło musi różnić się od starego",
+      "unknown": "Coś poszło nie tak. Spróbuj ponownie"
     }
   }
 }
