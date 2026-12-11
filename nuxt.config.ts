@@ -19,7 +19,12 @@ export default defineNuxtConfig({
     "@nuxt/eslint",
     "@nuxt/devtools",
     "@nuxtjs/i18n",
+    "@nuxtjs/supabase",
   ],
+  supabase: {
+    redirect: false,
+    types: false,
+  },
   i18n: {
     strategy: "prefix",
     defaultLocale: "pl",

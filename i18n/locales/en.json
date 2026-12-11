@@ -8,6 +8,44 @@
     },
     "attributes": {
       "name": "Attributes"
+    },
+    "login": {
+      "name": "Sign in",
+      "tab": {
+        "password": "Password",
+        "magicLink": "Magic link"
+      },
+      "separator": "or",
+      "noAccount": "Don't have an account?",
+      "NuxtLink": {
+        "text": {
+          "forgotPassword": "Forgot your password?",
+          "register": "Create one"
+        }
+      }
+    },
+    "register": {
+      "name": "Create account",
+      "hasAccount": "Already have an account?",
+      "NuxtLink": {
+        "text": "Sign in"
+      }
+    },
+    "forgotPassword": {
+      "name": "Reset password",
+      "NuxtLink": {
+        "text": "Back to sign in"
+      }
+    },
+    "updatePassword": {
+      "name": "Set new password"
+    },
+    "confirm": {
+      "name": "Signing in",
+      "waiting": "Completing sign in…",
+      "NuxtLink": {
+        "text": "Back to sign in"
+      }
     }
   },
   "SearchForm": {
@@ -171,6 +209,125 @@
     },
     "attributes": {
       "min": "This field must contain at least {min} values"
+    }
+  },
+  "AuthFormPassword": {
+    "Field": {
+      "email": {
+        "label": "Email"
+      },
+      "password": {
+        "label": "Password"
+      }
+    },
+    "ButtonPrimary": {
+      "text": "Sign in"
+    }
+  },
+  "AuthFormMagicLink": {
+    "Field": {
+      "email": {
+        "label": "Email"
+      }
+    },
+    "ButtonPrimary": {
+      "text": "Send magic link"
+    },
+    "ButtonText": {
+      "text": "Use a different email"
+    },
+    "AuthMessage": {
+      "text": "The magic link has been successfully sent to the provided email address."
+    }
+  },
+  "AuthFormRegister": {
+    "Field": {
+      "email": {
+        "label": "Email"
+      },
+      "password": {
+        "label": "Password"
+      },
+      "passwordConfirmation": {
+        "label": "Confirm password"
+      }
+    },
+    "ButtonPrimary": {
+      "text": "Create account"
+    },
+    "AuthMessage": {
+      "text": "Check your inbox to confirm your email address."
+    }
+  },
+  "AuthFormForgotPassword": {
+    "Field": {
+      "email": {
+        "label": "Email"
+      }
+    },
+    "ButtonPrimary": {
+      "text": "Send reset link"
+    },
+    "AuthMessage": {
+      "text": "If an account exists for this email, a reset link is on its way."
+    }
+  },
+  "AuthFormUpdatePassword": {
+    "Field": {
+      "password": {
+        "label": "New password"
+      },
+      "passwordConfirmation": {
+        "label": "Confirm password"
+      }
+    },
+    "ButtonPrimary": {
+      "text": "Update password"
+    },
+    "AuthMessage": {
+      "text": {
+        "success": "Your password has been updated.",
+        "noSession": "This reset link is invalid or has expired."
+      }
+    },
+    "NuxtLink": {
+      "text": {
+        "signIn": "Sign in with your new password",
+        "requestNewLink": "Request a new link"
+      }
+    }
+  },
+  "AuthOAuthButton": {
+    "Button": {
+      "text": "Continue with {provider}"
+    }
+  },
+  "AuthUserMenu": {
+    "NuxtLink": {
+      "text": "Sign in"
+    },
+    "ButtonText": {
+      "text": "Sign out"
+    }
+  },
+  "AuthValidationSchema": {
+    "required": "This field is required",
+    "email": "Enter a valid email address",
+    "password": {
+      "min": "Password must have at least {min} characters",
+      "match": "Passwords do not match"
+    }
+  },
+  "Auth": {
+    "errors": {
+      "invalid_credentials": "Invalid email or password",
+      "email_not_confirmed": "Confirm your email address before signing in",
+      "user_already_exists": "An account with this email already exists",
+      "otp_expired": "The link is invalid or has expired",
+      "over_email_send_rate_limit": "Too many emails sent. Try again later",
+      "weak_password": "This password is too weak",
+      "same_password": "The new password must differ from the old one",
+      "unknown": "Something went wrong. Try again"
     }
   }
 }
