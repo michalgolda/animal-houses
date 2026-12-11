@@ -13,11 +13,11 @@ name: OSV-Scanner
 
 on:
   pull_request:
-    branches: [ "develop" ]
+    branches: ["develop"]
   merge_group:
-    branches: [ "develop" ]
+    branches: ["develop"]
   push:
-    branches: [ "develop" ]
+    branches: ["develop"]
 
 permissions:
   actions: read
