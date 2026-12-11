@@ -1,6 +1,15 @@
 import { defineNuxtConfig } from "nuxt/config";
 import tailwindcss from "@tailwindcss/vite";
 
+// On Vercel preview and development deployments every build has its own
+// host (VERCEL_URL, without protocol), so use it for auth redirect links.
+// Production sets NUXT_PUBLIC_SITE_URL instead; locally both are unset.
+const { VERCEL_ENV, VERCEL_URL } = process.env;
+const vercelUrl =
+  VERCEL_URL && (VERCEL_ENV === "preview" || VERCEL_ENV === "development")
+    ? `${VERCEL_URL.startsWith("localhost") ? "http" : "https"}://${VERCEL_URL}`
+    : "";
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: "2026-12-03",
@@ -23,9 +32,9 @@ export default defineNuxtConfig({
   ],
   runtimeConfig: {
     public: {
-      // Origin used in auth redirect links (NUXT_PUBLIC_SITE_URL).
-      // Empty = the browser's current origin.
-      siteUrl: "",
+      // Origin used in auth redirect links. NUXT_PUBLIC_SITE_URL overrides
+      // it at runtime; empty = the browser's current origin.
+      siteUrl: vercelUrl,
     },
   },
   supabase: {
