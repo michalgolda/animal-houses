@@ -17,13 +17,17 @@ export const useAuth = () => {
   const user = useSupabaseUser();
   const { t } = useI18n();
   const localePath = useLocalePath();
-  const requestUrl = useRequestURL();
+  const { siteUrl } = useRuntimeConfig().public;
 
   const loading = ref(false);
   const error = ref<string | null>(null);
 
-  const absoluteUrl = (routeName: string) =>
-    `${requestUrl.origin}${localePath(routeName)}`;
+  // Where Supabase sends the user back after an email link or OAuth.
+  // Only called from click/submit handlers, so `window` is available.
+  const absoluteUrl = (routeName: string) => {
+    const origin = (siteUrl || window.location.origin).replace(/\/+$/, "");
+    return `${origin}${localePath(routeName)}`;
+  };
 
   const toMessage = (authError: AuthError) => {
     const code = authError.code as (typeof KNOWN_ERROR_CODES)[number];
