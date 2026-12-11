@@ -21,6 +21,13 @@ export default defineNuxtConfig({
     "@nuxtjs/i18n",
     "@nuxtjs/supabase",
   ],
+  runtimeConfig: {
+    public: {
+      // Origin used in auth redirect links (NUXT_PUBLIC_SITE_URL).
+      // Empty = the browser's current origin.
+      siteUrl: "",
+    },
+  },
   supabase: {
     redirect: false,
     types: false,
