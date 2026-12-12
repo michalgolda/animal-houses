@@ -160,7 +160,17 @@ The app is deployed on **Vercel** at https://animal-houses.vercel.app.
 - Vercel's own Git deployments from `develop` are turned off in [`vercel.json`](vercel.json), so a commit that fails CI never reaches production. Other branches still get Vercel preview deployments.
 - Nuxt's build engine (Nitro) detects Vercel and uses its `vercel` preset automatically.
 - CD needs three repository secrets: `VERCEL_TOKEN` (created in Vercel → Account Settings → Tokens), and `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID` (from `.vercel/project.json` after running `vercel link` locally).
-- The app itself needs no environment variables. Because data lives in the browser's memory, each visitor gets their own copy of the seed catalog and changes are not shared between visitors.
+- The app reads its environment variables from the Vercel project (CD pulls them with `vercel pull`), so set them in Vercel → Project Settings → Environment Variables (see [`.env.example`](.env.example)):
+
+  | Variable                   | Environments                     | Purpose                                                                                                                                       |
+  | -------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+  | `NUXT_PUBLIC_SUPABASE_URL` | Production, Preview, Development | Supabase project URL used for sign-in.                                                                                                        |
+  | `NUXT_PUBLIC_SUPABASE_KEY` | Production, Preview, Development | Supabase publishable key.                                                                                                                     |
+  | `NUXT_PUBLIC_SITE_URL`     | Production only                  | Origin used in auth redirect links (magic link, sign-up confirmation, password reset, GitHub OAuth), e.g. `https://animal-houses.vercel.app`. |
+
+- Leave `NUXT_PUBLIC_SITE_URL` unset in Preview and Development: there the build falls back to Vercel's system variable `VERCEL_URL`, so each preview deployment redirects back to its own URL. Locally, leave it empty to use the browser's origin.
+- Every origin that auth may redirect to must also be allowed in Supabase → Authentication → URL Configuration: set **Site URL** to the production domain and add `https://*.vercel.app/**` and `http://localhost:3000/**` to **Redirect URLs**.
+- Because catalog data lives in the browser's memory, each visitor gets their own copy of the seed catalog and changes are not shared between visitors.
 
 To deploy your own copy, import the repository in Vercel; the Nuxt framework preset and `pnpm` are detected from the project.
 
