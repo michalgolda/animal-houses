@@ -33,6 +33,8 @@ The app ships with a seeded catalog of 20 products and 9 attributes so it is usa
 - **Sortable tables:** click a column header to toggle ascending/descending sort, with date-aware sorting for the creation date.
 - **Configurable columns:** show or hide table columns, including attribute columns, within sensible limits (2–6 visible).
 - **Currency switch:** view prices in PLN, EUR or USD using live exchange rates.
+- **Optional sign-in:** Supabase Auth with email/password, magic link and GitHub OAuth, plus registration and password reset; the catalog stays usable without an account.
+- **Translations:** Polish and English locales with locale-prefixed routes (`/pl/...`, `/en/...`) and a language switcher in the top bar.
 - **Responsive layout:** collapsible filter panel and stacked navigation on small screens.
 
 ---
@@ -74,13 +76,14 @@ flowchart LR
     UI --> Cur["useCurrency"] --> API(["exchangerate-api.com"])
 ```
 
-| Path                | Responsibility                                                                 |
-| ------------------- | ------------------------------------------------------------------------------ |
-| `pages/`            | Route entry points; `/` redirects to `/products`                               |
-| `components/`       | UI grouped by domain: `product/`, `attribute/`, `search/`, `table/`, `button/` |
-| `composables/`      | State and logic: storage, search, filter, sort, modals, columns, currency      |
-| `assets/*.json`     | Seed data loaded into the store on first use                                   |
-| `tests/components/` | Component tests mirroring the `components/` tree                               |
+| Path                 | Responsibility                                                                 |
+| -------------------- | ------------------------------------------------------------------------------ |
+| `pages/`             | Route entry points; `/` redirects to `/products`                               |
+| `components/`        | UI grouped by domain: `product/`, `attribute/`, `search/`, `table/`, `button/` |
+| `composables/`       | State and logic: storage, search, filter, sort, modals, columns, currency      |
+| `assets/*.json`      | Seed data loaded into the store on first use                                   |
+| `tests/components/`  | Component tests mirroring the `components/` tree                               |
+| `tests/composables/` | Unit tests for the data composables (data handler, search, filter, sort)       |
 
 ---
 
@@ -181,7 +184,7 @@ pnpm lint         # ESLint + Prettier check
 pnpm lint:fix     # auto-fix formatting and lint issues
 ```
 
-Tests run in the Nuxt Vitest environment and cover the UI components (buttons, fields, modals, forms, tables, search, filters) with snapshot and behavior tests.
+Tests run in the Nuxt Vitest environment and cover the UI components (buttons, fields, modals, forms, tables, search, filters) with snapshot and behavior tests, plus unit tests for the composables that drive the tables (`useDataHandler`, `useSearch`, `useFilter`, `useSort`).
 
 Git hooks enforce quality locally: Husky runs the test suite on `pre-push` and commitlint enforces Conventional Commits on `commit-msg`. In GitHub Actions, the CI workflow runs `lint` and `tests` on every push and pull request to `develop`, and gates production deployment.
 
@@ -198,7 +201,7 @@ Git hooks enforce quality locally: Husky runs the test suite on `pre-push` and c
 - **Authentication:** ~~sign-in with Supabase Auth — email/password and magic link, plus GitHub via OAuth~~ (done; signing in is optional and the catalog stays usable without an account). Still to do: Google as a second OAuth provider, and role-based access so only admins can edit the catalog.
 - **Server-side search:** replace client-side Fuse.js with Postgres full-text search, then a hybrid mode that blends keyword ranking with semantic similarity (kNN search over product embeddings, e.g. pgvector).
 - **Checkout:** a customer-facing storefront with cart and a Stripe Checkout flow, using webhooks to confirm payments and decrement stock.
-- **Quality:** ~~a GitHub Actions workflow running lint and tests with a status badge~~ (done: CI/CD workflows) and ~~dependency vulnerability scanning~~ (done: OSV-Scanner workflow). Still to do: unit tests for the composables (`useDataHandler`, `useSearch`, `useFilter`, `useSort`).
+- **Quality:** ~~a GitHub Actions workflow running lint and tests with a status badge~~ (done: CI/CD workflows), ~~dependency vulnerability scanning~~ (done: OSV-Scanner workflow) and ~~unit tests for the composables (`useDataHandler`, `useSearch`, `useFilter`, `useSort`)~~ (done: `tests/composables/`).
 - ~~**Translations:** extract hard-coded Polish labels into locale files with `@nuxtjs/i18n`, add English, and a language switcher in the top bar.~~ Done: Polish and English locales with locale-prefixed routes (`/pl/...`, `/en/...`) and a language switcher in the top bar.
 
 ---
