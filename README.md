@@ -195,10 +195,10 @@ Git hooks enforce quality locally: Husky runs the test suite on `pre-push` and c
 **Roadmap**
 
 - **Persistence:** move the catalog from in-memory state to a database-backed API (Supabase Postgres).
-- **Authentication:** sign-in with Supabase Auth — email/password and magic link, plus external identity providers (Google, GitHub) via OAuth — with role-based access so only admins can edit the catalog.
+- **Authentication:** ~~sign-in with Supabase Auth — email/password and magic link, plus GitHub via OAuth~~ (done; signing in is optional and the catalog stays usable without an account). Still to do: Google as a second OAuth provider, and role-based access so only admins can edit the catalog.
 - **Server-side search:** replace client-side Fuse.js with Postgres full-text search, then a hybrid mode that blends keyword ranking with semantic similarity (kNN search over product embeddings, e.g. pgvector).
 - **Checkout:** a customer-facing storefront with cart and a Stripe Checkout flow, using webhooks to confirm payments and decrement stock.
-- **Quality:** ~~a GitHub Actions workflow running lint and tests with a status badge~~ (done: CI/CD workflows), and unit tests for the composables (`useDataHandler`, `useSearch`, `useFilter`, `useSort`).
+- **Quality:** ~~a GitHub Actions workflow running lint and tests with a status badge~~ (done: CI/CD workflows) and ~~dependency vulnerability scanning~~ (done: OSV-Scanner workflow). Still to do: unit tests for the composables (`useDataHandler`, `useSearch`, `useFilter`, `useSort`).
 - ~~**Translations:** extract hard-coded Polish labels into locale files with `@nuxtjs/i18n`, add English, and a language switcher in the top bar.~~ Done: Polish and English locales with locale-prefixed routes (`/pl/...`, `/en/...`) and a language switcher in the top bar.
 
 ---
